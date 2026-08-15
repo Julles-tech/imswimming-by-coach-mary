@@ -139,6 +139,82 @@
   }
 }
 
+/* Hero "sunny pool day" background — see components/home/pool-background.tsx */
+@keyframes wave-drift-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes wave-drift-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes bubble-rise {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--bubble-opacity, 0.5);
+  }
+  88% {
+    opacity: var(--bubble-opacity, 0.5);
+  }
+  100% {
+    transform: translateY(-92vh) translateX(var(--bubble-drift, 14px));
+    opacity: 0;
+  }
+}
+@keyframes sun-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes toy-bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--toy-rot-a, -4deg));
+  }
+  50% {
+    transform: translateY(-14px) rotate(var(--toy-rot-b, 4deg));
+  }
+}
+
+/* Motion is opt-in here rather than collapsed after the fact: under reduced
+   motion, `animation-duration: 0.001ms` (below) would snap each of these
+   straight to its LAST keyframe — for bubble-rise that's fully transparent
+   and translated off-screen, i.e. invisible. Scoping to no-preference means
+   reduced-motion users simply see each element's natural resting state. */
+@media (prefers-reduced-motion: no-preference) {
+  .pool-anim-wave-l {
+    animation: wave-drift-left var(--wave-dur, 30s) linear infinite;
+  }
+  .pool-anim-wave-r {
+    animation: wave-drift-right var(--wave-dur, 30s) linear infinite;
+  }
+  .pool-anim-bubble {
+    animation: bubble-rise var(--bubble-duration, 14s) ease-in infinite;
+    animation-delay: var(--bubble-delay, 0s);
+  }
+  .pool-anim-sun {
+    animation: sun-spin 90s linear infinite;
+  }
+  .pool-anim-toy {
+    animation: toy-bob var(--toy-dur, 6s) ease-in-out infinite;
+    animation-delay: var(--toy-delay, 0s);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

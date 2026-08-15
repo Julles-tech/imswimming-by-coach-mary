@@ -2,60 +2,21 @@
 
 import { motion } from "framer-motion";
 import { MessageCircle, ShieldCheck, Sparkles as SparklesIcon, Star } from "lucide-react";
-import dynamic from "next/dynamic";
-import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { PoolBackground } from "@/components/home/pool-background";
 import { WaveDivider } from "@/components/ui/wave-divider";
 import { defaultWhatsappMessage, siteConfig, whatsappLink } from "@/lib/site-config";
 
-const HeroScene = dynamic(() => import("./hero-scene").then((m) => m.HeroScene), {
-  ssr: false,
-  loading: () => null,
-});
-
-function useReducedMotion() {
-  const [reduced, setReduced] = useState(false);
-  useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- sync initial value from a browser-only API after mount
-    setReduced(mq.matches);
-    const listener = () => setReduced(mq.matches);
-    mq.addEventListener("change", listener);
-    return () => mq.removeEventListener("change", listener);
-  }, []);
-  return reduced;
-}
-
 export function Hero() {
-  const reducedMotion = useReducedMotion();
-
   return (
     <section className="relative flex min-h-[92vh] items-center overflow-hidden bg-navy-900 pt-20">
-      <div className="absolute inset-0">
-        {reducedMotion ? (
-          <div className="h-full w-full bg-[radial-gradient(ellipse_at_top,_#ffc600_0%,_#ef3f6c_22%,_#00aeef_48%,_#003568_75%,_#001d3d_100%)]" />
-        ) : (
-          <HeroScene />
-        )}
-      </div>
-      <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/55 to-transparent" />
-      <div className="absolute inset-0 bg-gradient-to-r from-navy-950/70 via-transparent to-navy-950/30" />
+      <PoolBackground />
+
       <div
         aria-hidden
-        className="absolute inset-x-0 top-0 h-2/3 bg-gradient-to-b from-orange-500/35 via-sun-400/10 to-transparent"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_60%_55%_at_50%_38%,rgba(0,29,61,0.55)_0%,rgba(0,29,61,0)_70%)]"
       />
-      <div
-        aria-hidden
-        className="absolute -top-32 right-0 h-[32rem] w-[32rem] rounded-full bg-orange-500/40 blur-3xl"
-      />
-      <div
-        aria-hidden
-        className="absolute top-16 right-1/4 h-56 w-56 rounded-full bg-sun-400/35 blur-3xl"
-      />
-      <div
-        aria-hidden
-        className="absolute -bottom-10 left-1/4 h-64 w-64 rounded-full bg-sun-400/20 blur-3xl"
-      />
+      <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/35 to-transparent" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 pb-24 pt-10 sm:px-8">
         <div className="mx-auto flex max-w-3xl flex-col items-center text-center">

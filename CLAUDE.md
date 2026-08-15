@@ -29,7 +29,7 @@ This is a real, client-facing production build — not a template or demo.
 |---|---|---|
 | Framework | Next.js 16 (App Router) + TypeScript | Latest stable `create-next-app` output at build time; satisfies "14+" requirement with current tooling, static generation for content pages, one dynamic API route for the contact form. |
 | Styling | Tailwind CSS v4 (CSS-first `@theme`, no `tailwind.config.ts`) | Ships as the current Tailwind major with `create-next-app`; design tokens live in `src/app/globals.css`. |
-| Animation | Framer Motion (scroll reveals, menu/accordion transitions) + React Three Fiber/drei (hero water shader) | Framer Motion for the UI-level micro-interactions; R3F isolated to one lazy-loaded hero component so the rest of the site stays light. |
+| Animation | Framer Motion (scroll reveals, menu/accordion transitions) + hand-built CSS/SVG animation for the hero background | Framer Motion for UI-level micro-interactions. The hero background was originally a React Three Fiber water shader; see §5 for why it was replaced with a pure CSS/SVG 2D scene (no WebGL dependency at all now). |
 | Forms | react-hook-form + zod (`src/lib/contact-schema.ts`, shared by the client form and the API route) | Type-safe validation on both sides with one schema. |
 | Icons | lucide-react | Brand/social icons (Instagram, TikTok) were removed from recent lucide-react releases, so `src/components/icons/social-icons.tsx` has two small hand-drawn substitutes. |
 | Theme | next-themes | Class-based dark mode (`.dark`) with system-preference default and a manual toggle in the nav. |
@@ -111,21 +111,42 @@ requirement, with 100% original content, brand, and visual identity:
 Nothing from aqua-tots.com's own name, logo, copy, imagery, or code was
 copied — only the layout rhythm and interaction mechanics described above.
 
-## 5. Hero: why a custom water shader (not a literal 3D object)
+## 5. Hero background: "Sunny Pool Day" (2D, not 3D)
 
-The hero (`src/components/home/hero-scene.tsx`) renders a custom GLSL
-vertex/fragment shader on a plane — layered sine waves drive vertex
-displacement, with an analytic-normal Lambert light term and a foam
-highlight on wave crests — plus a `drei` `<Sparkles>` layer for shimmering
-light glints, evoking a pool surface rather than a decorative abstract
-shape. Water *is* this business's actual medium, so this was judged more
-meaningful than a generic tech-demo 3D object or a literal rendered
-swimmer. It is:
-- **Lazy-loaded** via `next/dynamic({ ssr: false })` so the Three.js/R3F
-  bundle is fully code-split from the rest of the site.
-- **Reduced-motion aware**: `src/components/home/hero.tsx` checks
-  `prefers-reduced-motion` and swaps the entire Canvas for a static CSS
-  radial gradient when motion is disabled — the Canvas never mounts.
+**History:** the hero originally rendered a custom GLSL water-shader plane
+via React Three Fiber. The client asked for a hand-illustrated, kid-appealing
+2D scene instead — something a parent (or a toddler) would recognize as
+"this is a kids' swim school" at a glance, not an abstract tech effect. The
+3D approach was removed entirely (`three`, `@react-three/fiber`,
+`@react-three/drei` are no longer dependencies) and replaced with
+`src/components/home/pool-background.tsx`, pure CSS/SVG, no WebGL:
+
+- **A slowly-spinning sunburst** (`Sunburst`, 14 rounded rays + a glowing
+  core, `sun-spin` 90s rotation) anchored in the top-right corner.
+- **Three translucent wave "ribbons"** (`WaveRibbon`) — the same tiled/loop
+  technique as `WaveDivider` (draw one wave path twice at `width: 200%`,
+  animate `translateX` 0 → -50% for a seamless scroll), at different
+  heights, colors, speeds, and directions for a layered parallax feel.
+- **A field of 22 rising bubbles** in all four brand colors + white,
+  hand-tuned sizes/speeds/delays (`bubble-rise`), each with a `rest` height
+  used as its static resting position.
+- **Three flat, chunky pool-toy doodles** — a beach ball, a rubber duck, a
+  striped swim ring (`pool-doodles.tsx`) — positioned in the corners,
+  desktop/tablet only (`lg:block`/`xl:block`) so they never compete with
+  centered text on small screens, each gently bobbing (`toy-bob`).
+
+**Reduced-motion handling is intentionally not the "collapse duration to
+~0" trick used elsewhere in this file.** That approach snaps an infinite
+animation to its *last* keyframe — for `bubble-rise` that's fully
+transparent and translated off-screen, i.e. every bubble would just vanish.
+Instead, all four animation classes (`pool-anim-wave-l/r`, `pool-anim-bubble`,
+`pool-anim-sun`, `pool-anim-toy`) are defined *inside*
+`@media (prefers-reduced-motion: no-preference)` in `globals.css`, and every
+element already has a sensible static resting style (its own position/
+rotation/opacity) applied outside that block. Reduced-motion users get the
+full illustrated composition, just motionless — nothing is hidden or
+mounted/unmounted conditionally, so there's no client-side reduced-motion
+hook needed in `hero.tsx` at all anymore.
 
 ## 6. Folder structure
 
