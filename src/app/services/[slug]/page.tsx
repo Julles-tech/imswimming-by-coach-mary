@@ -49,6 +49,10 @@ export default async function ServiceDetailPage({
           aria-hidden
           className="absolute -right-24 top-10 h-80 w-80 rounded-full bg-aqua-400/15 blur-3xl"
         />
+        <div
+          aria-hidden
+          className="absolute -left-16 bottom-0 h-64 w-64 rounded-full bg-orange-500/15 blur-3xl"
+        />
         <Container className="relative max-w-3xl">
           <Reveal>
             <div className="flex h-14 w-14 items-center justify-center rounded-[var(--radius-md)] bg-white/10 text-aqua-300">

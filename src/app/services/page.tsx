@@ -26,6 +26,10 @@ export default function ServicesPage() {
           aria-hidden
           className="absolute -left-24 top-16 h-80 w-80 rounded-full bg-gold-500/15 blur-3xl"
         />
+        <div
+          aria-hidden
+          className="absolute -right-16 bottom-0 h-64 w-64 rounded-full bg-orange-500/15 blur-3xl"
+        />
         <Container className="relative">
           <Reveal className="max-w-2xl">
             <Eyebrow className="text-aqua-300">Our programs</Eyebrow>

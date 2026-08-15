@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { MessageCircle } from "lucide-react";
+import Image from "next/image";
 import { InstagramIcon, TiktokIcon } from "@/components/icons/social-icons";
 import { Button } from "@/components/ui/button";
 import { Container, Eyebrow } from "@/components/ui/section";
@@ -20,9 +21,25 @@ export default function GalleryPage() {
   return (
     <>
       <section className="relative overflow-hidden bg-navy-900 pt-32 pb-24 text-white sm:pt-40">
+        <Image
+          src="/photos/freestyle-action-banner.webp"
+          alt=""
+          fill
+          priority
+          aria-hidden
+          className="object-cover opacity-30"
+        />
+        <div
+          aria-hidden
+          className="absolute inset-0 bg-gradient-to-t from-navy-900 via-navy-900/85 to-navy-900/60"
+        />
         <div
           aria-hidden
           className="absolute -left-24 top-16 h-80 w-80 rounded-full bg-aqua-400/15 blur-3xl"
+        />
+        <div
+          aria-hidden
+          className="absolute -right-16 bottom-0 h-64 w-64 rounded-full bg-sun-400/20 blur-3xl"
         />
         <Container className="relative max-w-2xl">
           <Reveal>

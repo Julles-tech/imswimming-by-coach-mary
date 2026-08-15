@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { Award, HeartHandshake, MessageCircle, ShieldCheck, Waves } from "lucide-react";
+import { Award, HeartHandshake, MessageCircle, ShieldCheck } from "lucide-react";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { PhotoPlaceholder } from "@/components/ui/photo-placeholder";
 import { Container, Eyebrow, Section } from "@/components/ui/section";
 import { Reveal, RevealGroup } from "@/components/ui/reveal";
 import { WaveDivider } from "@/components/ui/wave-divider";
@@ -52,6 +52,10 @@ export default function AboutPage() {
           aria-hidden
           className="absolute -right-32 top-10 h-96 w-96 rounded-full bg-aqua-400/15 blur-3xl"
         />
+        <div
+          aria-hidden
+          className="absolute -left-20 bottom-0 h-72 w-72 rounded-full bg-orange-500/15 blur-3xl"
+        />
         <Container className="relative">
           <Reveal className="max-w-2xl">
             <Eyebrow className="text-aqua-300">Our story</Eyebrow>
@@ -75,11 +79,21 @@ export default function AboutPage() {
       <Section tone="surface" className="py-20 sm:py-28">
         <Container className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <Reveal>
-            <PhotoPlaceholder
-              className="aspect-[4/5] w-full"
-              icon={<Waves className="h-16 w-16" strokeWidth={1.5} />}
-              label="Coach Mary Bernardo — poolside, Oud Metha"
-            />
+            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[var(--radius-lg)] shadow-lift">
+              <Image
+                src="/photos/coach-mary-portrait.webp"
+                alt="Coach Mary Bernardo poolside in Oud Metha, Dubai"
+                fill
+                sizes="(min-width: 1024px) 45vw, 100vw"
+                className="object-cover"
+                priority
+              />
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/80 to-transparent p-5">
+                <p className="font-display text-sm font-bold text-white">
+                  Coach Mary Bernardo — poolside, Oud Metha
+                </p>
+              </div>
+            </div>
           </Reveal>
           <Reveal delay={0.1}>
             <Eyebrow>Meet your coach</Eyebrow>

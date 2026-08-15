@@ -24,6 +24,10 @@ export default function FaqPage() {
           aria-hidden
           className="absolute -left-24 top-16 h-80 w-80 rounded-full bg-aqua-400/15 blur-3xl"
         />
+        <div
+          aria-hidden
+          className="absolute -right-16 bottom-0 h-64 w-64 rounded-full bg-orange-500/15 blur-3xl"
+        />
         <Container className="relative max-w-2xl">
           <Reveal>
             <Eyebrow className="text-aqua-300">FAQ</Eyebrow>

@@ -17,6 +17,11 @@
   --color-aqua-100: #e4f8fd;
   --color-gold-500: #f5b942;
   --color-gold-400: #f8cb6e;
+  --color-sun-400: #ffd35c;
+  --color-sun-300: #ffe08c;
+  --color-orange-600: #e8622c;
+  --color-orange-500: #f2894b;
+  --color-orange-400: #f7a468;
   --color-coral-600: #c23f31;
   --color-coral-500: #d9483a;
   --color-cream-100: #f7fbfd;
@@ -69,6 +74,11 @@
   --color-aqua-100: var(--color-aqua-100);
   --color-gold-500: var(--color-gold-500);
   --color-gold-400: var(--color-gold-400);
+  --color-sun-400: var(--color-sun-400);
+  --color-sun-300: var(--color-sun-300);
+  --color-orange-600: var(--color-orange-600);
+  --color-orange-500: var(--color-orange-500);
+  --color-orange-400: var(--color-orange-400);
   --color-coral-600: var(--color-coral-600);
   --color-coral-500: var(--color-coral-500);
   --color-cream-100: var(--color-cream-100);

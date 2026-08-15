@@ -51,8 +51,8 @@ const fragmentShader = /* glsl */ `
     float t = smoothstep(-0.22, 0.24, vHeight);
     vec3 base = mix(uColorDeep, uColorShallow, t);
     vec3 col = base + diff * 0.22;
-    float foam = smoothstep(0.15, 0.24, vHeight) * 0.45;
-    col += foam;
+    float foam = smoothstep(0.15, 0.24, vHeight) * 0.5;
+    col += foam * vec3(1.0, 0.82, 0.5);
     gl_FragColor = vec4(col, 1.0);
   }
 `;
@@ -98,7 +98,7 @@ export function HeroScene() {
       <color attach="background" args={["#0a2c47"]} />
       <fog attach="fog" args={["#0a2c47", 3, 7.5]} />
       <WaterSurface />
-      <Sparkles count={60} scale={[6, 2, 3]} size={2.5} speed={0.25} opacity={0.5} color="#e4f8fd" position={[0, 0.2, 0.5]} />
+      <Sparkles count={70} scale={[6, 2, 3]} size={3} speed={0.25} opacity={0.65} color="#ffd35c" position={[0, 0.2, 0.5]} />
     </Canvas>
   );
 }

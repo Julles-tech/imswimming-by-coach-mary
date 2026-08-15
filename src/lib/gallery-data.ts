@@ -24,7 +24,7 @@ export const galleryItems: GalleryItem[] = [
     title: "Sibling semi-private freestyle drills",
     platform: "instagram",
     category: "Semi-Private",
-    gradient: "linear-gradient(160deg, #f5b942 0%, #0e3a5c 100%)",
+    gradient: "linear-gradient(160deg, #ffd35c 0%, #e8622c 55%, #0e3a5c 100%)",
   },
   {
     title: "Group class relay day",
@@ -42,7 +42,7 @@ export const galleryItems: GalleryItem[] = [
     title: "Toddler water-confidence games",
     platform: "instagram",
     category: "Baby & Me",
-    gradient: "linear-gradient(160deg, #d9483a 0%, #0a2c47 100%)",
+    gradient: "linear-gradient(160deg, #f2894b 0%, #d9483a 55%, #0a2c47 100%)",
   },
   {
     title: "Home-pool private lesson recap",
@@ -54,6 +54,6 @@ export const galleryItems: GalleryItem[] = [
     title: "Beginner to backstroke in 6 weeks",
     platform: "instagram",
     category: "Group",
-    gradient: "linear-gradient(160deg, #f8cb6e 0%, #134a73 100%)",
+    gradient: "linear-gradient(160deg, #ffe08c 0%, #f2894b 60%, #134a73 100%)",
   },
 ];

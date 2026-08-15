@@ -47,9 +47,19 @@ utility is generated from those tokens — there is no second source of truth.
 
 - `navy-950` `#071c2e` / `navy-900` `#0a2c47` / `navy-800` `#0e3a5c` — primary dark surfaces, nav, footer.
 - `blue-500` `#1c77ae`, `aqua-500` `#3fa9e0`, `aqua-400` `#4fc1e9` — primary brand accent (pool-water blues from the flyer's gradient sky/water).
-- `gold-500` `#f5b942` — the flyer's sun/highlight yellow; used for the primary CTA button and the offer badge so it reads as "the important button" everywhere.
-- `coral-500` `#d9483a` — the flyer's "55% OFF" stamp red; used sparingly for urgency (offer banner, form errors).
+- `gold-500` `#f5b942`, `sun-400` `#ffd35c` — the flyer's sun/highlight yellows; `gold-500` is the primary CTA/button color everywhere, `sun-400` is the brighter glow/sparkle tone.
+- `orange-600` `#e8622c` / `orange-500` `#f2894b` — the flyer's "Personal Coaching" ribbon and sandy-sunset orange. Added in a second design pass (see below) to push the tropical/kiddie energy further: hero sunset wash, decorative blobs on every page hero, USP icon chips, gallery tile gradients, offer banner.
+- `coral-500` `#d9483a` — the flyer's "55% OFF" stamp red; reserved for genuine urgency/error states now that orange carries the general "warm accent" role.
 - `cream-50/100` — light-mode background, evoking the flyer's sky rather than a stock white.
+
+**Design note (v2 pass):** the first pass leaned on gold as the only warm
+accent; the client asked for a stronger tropical/kiddie feel matching
+`IGpost-1.png`'s sun-and-beach energy, so a full `orange`/`sun` scale was
+added and threaded through the hero (a real sunset-over-pool gradient wash
++ warm-tinted wave foam in the shader + gold sparkles instead of white),
+every page hero's decorative blobs, and the icon chips in the homepage USP
+section (each card now gets a different warm/cool accent instead of one
+uniform color) for a more playful, less corporate feel.
 
 **Typography** — `next/font/google`:
 - Display: **Baloo 2** (`--font-display`) — rounded and warm enough to feel kid-friendly without tipping into "childish," used for all headings, nav, buttons.
@@ -131,11 +141,12 @@ src/
     layout/                    # Navbar, Footer, WhatsApp FAB
     home/                       # Homepage-only sections
     forms/                       # ContactForm
-    ui/                           # Button, Section/Container, Reveal, WaveDivider, PhotoPlaceholder
+    ui/                           # Button, Section/Container, Reveal, WaveDivider
     icons/                         # Instagram/TikTok substitutes (see §2)
   lib/
     site-config.ts              # All business facts: contact info, hours, offer, WhatsApp helper
     services-data.ts            # The 4 programs' full content
+    photo-data.ts                # Homepage photo showcase captions/order (see §10)
     testimonials-data.ts
     faq-data.ts
     gallery-data.ts
@@ -242,8 +253,21 @@ replace before launch.
   page are drawn from the client's own real promotional material, not
   invented — but the exact certification names should be verified with
   Coach Mary for accuracy before publishing.
-- Coach Mary's photo is a styled gradient placeholder
-  (`PhotoPlaceholder` component) — swap for a real photo.
+
+**Homepage & About photos (`public/photos/`, `src/lib/photo-data.ts`):**
+- These are **real, un-invented photos** — cropped directly from the
+  client's own Instagram promo graphics (`docs/brand-reference/IGpost-1.png`,
+  `IGpost-2.png`), which already show Coach Mary in the pool with babies,
+  toddlers, and a kids' group class. They are *not* stock photos and no
+  images of unrelated third parties were used.
+- They were flyer graphics originally, so resolution is modest (upscaled
+  slightly with sharpening) and a couple of tiles retain a faint white
+  border sliver from the source's polaroid-style framing. Treat as a
+  strong temporary placeholder — swap for fresh, individually shot
+  photography (ideally at native resolution) when available, keeping the
+  same file names in `public/photos/` so no code changes are needed.
+- The About page portrait (`coach-mary-portrait.webp`) is a genuine crop of
+  Coach Mary from the same source material, not a stock image.
 
 **Testimonials (`src/lib/testimonials-data.ts`):**
 - All 5 are fabricated, clearly representative-only placeholders (also

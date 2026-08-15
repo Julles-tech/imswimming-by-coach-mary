@@ -3,6 +3,7 @@ import { FinalCta } from "@/components/home/final-cta";
 import { GalleryTeaser } from "@/components/home/gallery-teaser";
 import { Hero } from "@/components/home/hero";
 import { OfferBanner } from "@/components/home/offer-banner";
+import { PhotoShowcase } from "@/components/home/photo-showcase";
 import { ServicesOverview } from "@/components/home/services-overview";
 import { SocialProof } from "@/components/home/social-proof";
 import { UspSection } from "@/components/home/usp-section";
@@ -20,6 +21,7 @@ export default function HomePage() {
     <>
       <Hero />
       <UspSection />
+      <PhotoShowcase />
       <ServicesOverview />
       <OfferBanner />
       <SocialProof />
