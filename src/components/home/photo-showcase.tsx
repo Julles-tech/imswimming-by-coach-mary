@@ -6,9 +6,22 @@ import { Reveal, RevealGroup } from "@/components/ui/reveal";
 import { showcasePhotos } from "@/lib/photo-data";
 import { defaultWhatsappMessage, whatsappLink } from "@/lib/site-config";
 
+// Bento placement for the 5 non-featured tiles, in order: a column beside
+// the feature photo, then a row underneath — see the grid comment below.
+const ACCENT_PLACEMENT = [
+  "md:col-start-3 md:row-start-1",
+  "md:col-start-3 md:row-start-2",
+  "md:col-start-1 md:row-start-3",
+  "md:col-start-2 md:row-start-3",
+  "md:col-start-3 md:row-start-3",
+];
+
 export function PhotoShowcase() {
+  const featured = showcasePhotos.find((p) => p.featured) ?? showcasePhotos[0];
+  const accents = showcasePhotos.filter((p) => p !== featured);
+
   return (
-    <Section tone="cream" className="relative overflow-hidden py-14 sm:py-20">
+    <Section tone="cream" className="relative overflow-hidden py-16 sm:py-24">
       <div
         aria-hidden
         className="absolute -left-20 top-10 h-72 w-72 rounded-full bg-sun-400/25 blur-3xl"
@@ -37,22 +50,49 @@ export function PhotoShowcase() {
           </Reveal>
         </div>
 
-        <RevealGroup className="mx-auto mt-10 grid max-w-4xl grid-cols-3 gap-3 sm:grid-cols-6 sm:gap-4">
-          {showcasePhotos.map((photo) => (
-            <Reveal key={photo.src} as="li" className="group relative list-none">
-              <div className="relative aspect-square overflow-hidden rounded-xl shadow-soft">
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  fill
-                  sizes="(min-width: 640px) 16vw, 30vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/85 via-navy-950/5 to-transparent p-2">
-                  <p className="font-display text-[10px] font-bold leading-tight text-white sm:text-xs">
-                    {photo.caption}
-                  </p>
-                </div>
+        {/* Bento: a featured tile (2x2) with a 2-tile column beside it and a
+            3-tile row beneath — a 3x3 grid on md+, a simple stack on mobile. */}
+        <RevealGroup className="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 md:grid-rows-3">
+          <Reveal
+            as="li"
+            className="group relative col-span-2 list-none overflow-hidden rounded-2xl shadow-soft aspect-[16/10] md:aspect-auto md:col-span-2 md:row-span-2 md:col-start-1 md:row-start-1"
+          >
+            <Image
+              src={featured.src}
+              alt={featured.alt}
+              fill
+              sizes="(min-width: 768px) 44vw, 90vw"
+              className="object-cover transition-transform duration-500 group-hover:scale-105"
+              priority={false}
+            />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/85 via-navy-950/10 to-transparent p-4">
+              <p className="font-display text-sm font-bold text-white sm:text-base">
+                {featured.caption}
+              </p>
+            </div>
+          </Reveal>
+
+          {accents.map((photo, i) => (
+            <Reveal
+              key={photo.src}
+              as="li"
+              className={`group relative list-none overflow-hidden rounded-2xl shadow-soft ${
+                i === accents.length - 1
+                  ? "col-span-2 aspect-[21/9] md:col-span-1 md:aspect-square"
+                  : "aspect-square"
+              } ${ACCENT_PLACEMENT[i] ?? ""}`}
+            >
+              <Image
+                src={photo.src}
+                alt={photo.alt}
+                fill
+                sizes="(min-width: 768px) 20vw, 45vw"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/85 via-navy-950/5 to-transparent p-2.5">
+                <p className="font-display text-xs font-bold leading-tight text-white">
+                  {photo.caption}
+                </p>
               </div>
             </Reveal>
           ))}
