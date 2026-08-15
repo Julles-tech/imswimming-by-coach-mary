@@ -58,14 +58,14 @@ export function Hero() {
       />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 pb-24 pt-10 sm:px-8">
-        <div className="max-w-2xl">
+        <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="mb-6 inline-flex items-center gap-2 rounded-full bg-gold-500/95 px-4 py-1.5 font-display text-sm font-bold text-navy-950 shadow-soft"
+            className="mb-6 inline-flex items-center gap-2 rounded-full bg-gold-500/95 px-5 py-2 font-display text-base font-bold text-navy-950 shadow-soft"
           >
-            <SparklesIcon className="h-4 w-4" />
+            <SparklesIcon className="h-5 w-5" />
             {siteConfig.offer.headline} registration — {siteConfig.offer.priceNow} AED
           </motion.div>
 
@@ -73,7 +73,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="font-display text-4xl font-extrabold leading-[1.08] text-white sm:text-5xl md:text-6xl"
+            className="font-display text-5xl font-extrabold leading-[1.08] text-white sm:text-6xl md:text-7xl"
           >
             Swim lessons Dubai families{" "}
             <span className="text-aqua-300">actually trust.</span>
@@ -83,7 +83,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="mt-6 max-w-xl text-lg leading-relaxed text-aqua-100/90 sm:text-xl"
+            className="mt-6 max-w-2xl text-xl leading-relaxed text-aqua-100/90 sm:text-2xl"
           >
             From a baby&apos;s first splash to adult beginners finding their confidence —
             Coach Mary brings 17 years of certified, safety-first coaching to your pool
@@ -94,13 +94,18 @@ export function Hero() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
-            className="mt-9 flex flex-col gap-4 sm:flex-row"
+            className="mt-9 flex flex-col gap-4 sm:flex-row sm:justify-center"
           >
-            <Button href={whatsappLink(defaultWhatsappMessage)} variant="whatsapp" size="lg">
+            <Button href={whatsappLink(defaultWhatsappMessage)} variant="whatsapp" size="lg" className="text-lg">
               <MessageCircle className="h-5 w-5" />
               WhatsApp Coach Mary
             </Button>
-            <Button href="/services" variant="outline" size="lg" className="border-white/70 text-white hover:bg-white hover:text-navy-950">
+            <Button
+              href="/services"
+              variant="outline"
+              size="lg"
+              className="border-white/70 text-lg text-white hover:bg-white hover:text-navy-950"
+            >
               Explore Classes
             </Button>
           </motion.div>
@@ -109,18 +114,18 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 0.45 }}
-            className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm font-medium text-aqua-100/80"
+            className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-base font-medium text-aqua-100/80"
           >
             <span className="flex items-center gap-2">
-              <ShieldCheck className="h-4 w-4 text-aqua-300" />
+              <ShieldCheck className="h-5 w-5 text-aqua-300" />
               Certified &amp; CPR trained
             </span>
             <span className="flex items-center gap-2">
-              <Star className="h-4 w-4 fill-gold-400 text-gold-400" />
+              <Star className="h-5 w-5 fill-gold-400 text-gold-400" />
               17 years teaching all ages
             </span>
             <span className="flex items-center gap-2">
-              <MessageCircle className="h-4 w-4 text-aqua-300" />
+              <MessageCircle className="h-5 w-5 text-aqua-300" />
               Home-pool lessons across Dubai
             </span>
           </motion.div>
