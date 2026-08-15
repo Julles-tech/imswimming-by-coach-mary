@@ -10,6 +10,7 @@ const exploreLinks = [
   { label: "All Services", href: "/services" },
   { label: "Gallery", href: "/gallery" },
   { label: "Testimonials", href: "/testimonials" },
+  { label: "Blog", href: "/blog" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact & Booking", href: "/contact" },
 ];

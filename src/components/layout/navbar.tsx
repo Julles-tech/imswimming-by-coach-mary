@@ -22,6 +22,7 @@ const navLinks = [
   },
   { label: "Gallery", href: "/gallery" },
   { label: "Testimonials", href: "/testimonials" },
+  { label: "Blog", href: "/blog" },
   { label: "FAQ", href: "/faq" },
 ];
 
@@ -155,7 +156,7 @@ export function Navbar() {
           <ThemeToggle />
           <Button href={whatsappLink(defaultWhatsappMessage)} variant="whatsapp" size="sm">
             <MessageCircle className="h-4 w-4" />
-            WhatsApp Us
+            Message Me
           </Button>
         </div>
 
@@ -227,7 +228,7 @@ export function Navbar() {
                 className="mt-3 w-full"
               >
                 <MessageCircle className="h-4 w-4" />
-                Message Coach Mary on WhatsApp
+                Message me on WhatsApp
               </Button>
             </nav>
           </motion.div>

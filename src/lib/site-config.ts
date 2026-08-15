@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: "IMswimming",
   tagline: "Swim lessons Dubai families trust",
   description:
-    "One-on-one and small-group swim lessons in Oud Metha, Dubai, for babies through adults. 17 years of certified coaching from Coach Mary — safety-first, confidence-building, and fun from the very first splash.",
+    "I'm Coach Mary, and I've spent 17 years teaching swimmers of every age in Oud Metha, Dubai — from a baby's first splash to an adult's first full lap. Safety-first, always at your pace, and genuinely fun.",
   url: "https://www.imswimming.ae",
   locale: "en-AE",
 
@@ -25,7 +25,7 @@ export const siteConfig = {
     country: "United Arab Emirates",
     full: "Oud Metha, Dubai, UAE",
     serviceNote:
-      "Home-pool lessons available across Dubai — we bring the class to your building or community pool.",
+      "I also teach at home pools across Dubai — I'm happy to come to your building or community pool.",
   },
 
   contact: {
@@ -33,10 +33,10 @@ export const siteConfig = {
     phoneE164: "+971561162634",
     whatsappNumber: "971561162634",
     email: "hello@imswimming.ae",
-    instagram: "https://www.instagram.com/imswimming.bycoachmary",
-    instagramHandle: "@imswimming.bycoachmary",
-    tiktok: "https://www.tiktok.com/@imswimming.bycoachmary",
-    tiktokHandle: "@imswimming.bycoachmary",
+    instagram: "https://www.instagram.com/imswimming_coachmary/",
+    instagramHandle: "@imswimming_coachmary",
+    tiktok: "https://www.tiktok.com/@imswimming_coachmary?_r=1&_t=ZS-98tu0j9Po4j",
+    tiktokHandle: "@imswimming_coachmary",
   },
 
   hours: [
@@ -50,7 +50,7 @@ export const siteConfig = {
     priceNow: "60",
     priceWas: "130",
     currency: "AED",
-    ctaNote: "Terms and conditions apply. Message us on WhatsApp to lock in your spot.",
+    ctaNote: "Terms and conditions apply — message me on WhatsApp and I'll get you booked in.",
   },
 } as const;
 

@@ -11,15 +11,18 @@ export function buildMetadata({
   path?: string;
 }): Metadata {
   const url = `${siteConfig.url}${path}`;
-  const fullTitle =
-    path === "/" ? title : `${title} | ${siteConfig.shortName}`;
+  // Root layout's `title.template` already appends " | {shortName}" to the
+  // <title> tag for every page, so `title` here must stay un-suffixed or it
+  // doubles up (e.g. "About | IMswimming | IMswimming"). OpenGraph/Twitter
+  // titles aren't run through that template, so they get the suffix here.
+  const socialTitle = path === "/" ? title : `${title} | ${siteConfig.shortName}`;
 
   return {
-    title: fullTitle,
+    title,
     description,
     alternates: { canonical: url },
     openGraph: {
-      title: fullTitle,
+      title: socialTitle,
       description,
       url,
       siteName: siteConfig.name,
@@ -28,7 +31,7 @@ export function buildMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: fullTitle,
+      title: socialTitle,
       description,
     },
   };

@@ -1,6 +1,7 @@
 "use client";
 
 import { Play } from "lucide-react";
+import Image from "next/image";
 import { useState } from "react";
 import { InstagramIcon, TiktokIcon } from "@/components/icons/social-icons";
 import { Reveal, RevealGroup } from "@/components/ui/reveal";
@@ -52,6 +53,13 @@ export function GalleryGrid() {
               className="group relative flex aspect-[3/4] flex-col justify-end overflow-hidden rounded-[var(--radius-lg)] shadow-soft"
               style={{ background: item.gradient }}
             >
+              <Image
+                src={item.thumbnail.src}
+                alt={item.thumbnail.alt}
+                fill
+                sizes="(min-width: 1024px) 22vw, 45vw"
+                className="object-cover opacity-90 transition-transform duration-500 group-hover:scale-105"
+              />
               <div className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-white/25 backdrop-blur-sm">
                 {item.platform === "instagram" ? (
                   <InstagramIcon className="h-4 w-4 text-white" />

@@ -36,8 +36,8 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="font-display text-5xl font-extrabold leading-[1.08] text-white sm:text-6xl md:text-7xl"
           >
-            Swim lessons Dubai families{" "}
-            <span className="text-aqua-300">actually trust.</span>
+            I&apos;ll help your family{" "}
+            <span className="text-aqua-300">feel safe in the water.</span>
           </motion.h1>
 
           <motion.p
@@ -46,9 +46,10 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="mt-6 max-w-2xl text-xl leading-relaxed text-aqua-100/90 sm:text-2xl"
           >
-            From a baby&apos;s first splash to adult beginners finding their confidence —
-            Coach Mary brings 17 years of certified, safety-first coaching to your pool
-            in Oud Metha, or your own building, anywhere in Dubai.
+            I&apos;m Coach Mary. For 17 years I&apos;ve taught swimmers of every
+            age — from a baby&apos;s first splash to an adult finally learning on
+            their own terms — right here in Oud Metha, or at your own building&apos;s
+            pool anywhere in Dubai.
           </motion.p>
 
           <motion.div
@@ -57,9 +58,14 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="mt-9 flex flex-col gap-4 sm:flex-row sm:justify-center"
           >
-            <Button href={whatsappLink(defaultWhatsappMessage)} variant="whatsapp" size="lg" className="text-lg">
+            <Button
+              href={whatsappLink(defaultWhatsappMessage)}
+              variant="whatsapp"
+              size="lg"
+              className="anim-cta-pulse text-lg"
+            >
               <MessageCircle className="h-5 w-5" />
-              WhatsApp Coach Mary
+              Message me on WhatsApp
             </Button>
             <Button
               href="/services"
@@ -67,7 +73,7 @@ export function Hero() {
               size="lg"
               className="border-white/70 text-lg text-white hover:bg-white hover:text-navy-950"
             >
-              Explore Classes
+              See my classes
             </Button>
           </motion.div>
 
@@ -83,18 +89,18 @@ export function Hero() {
             </span>
             <span className="flex items-center gap-2">
               <Star className="h-5 w-5 fill-gold-400 text-gold-400" />
-              17 years teaching all ages
+              17 years teaching every age
             </span>
             <span className="flex items-center gap-2">
               <MessageCircle className="h-5 w-5 text-aqua-300" />
-              Home-pool lessons across Dubai
+              I&apos;ll come to your pool, too
             </span>
           </motion.div>
         </div>
       </div>
 
       <div className="absolute inset-x-0 bottom-0 z-10">
-        <WaveDivider color="var(--surface)" />
+        <WaveDivider color="var(--usp-tone)" />
       </div>
     </section>
   );

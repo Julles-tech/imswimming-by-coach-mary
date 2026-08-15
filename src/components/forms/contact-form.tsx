@@ -62,13 +62,13 @@ export function ContactForm() {
           Message sent!
         </h3>
         <p className="mt-2 max-w-sm text-sm text-ink-900/70 dark:text-aqua-100/70">
-          Thanks for reaching out — Coach Mary typically replies within one business
-          day. For a faster response, message us directly on WhatsApp.
+          Thanks for reaching out — I typically reply within one business day.
+          For a faster response, message me directly on WhatsApp.
         </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
           <Button href={whatsappLink(defaultWhatsappMessage)} variant="whatsapp" size="md">
             <MessageCircle className="h-4 w-4" />
-            WhatsApp us instead
+            Message me on WhatsApp instead
           </Button>
           <Button variant="outline" size="md" onClick={() => setStatus("idle")}>
             Send another message
@@ -120,7 +120,7 @@ export function ContactForm() {
 
       <div>
         <label htmlFor="message" className="mb-1.5 block text-sm font-semibold text-navy-900 dark:text-white">
-          Tell us about your swimmer
+          Tell me about your swimmer
         </label>
         <textarea
           id="message"
@@ -136,8 +136,8 @@ export function ContactForm() {
       {status === "error" && (
         <div className="flex items-center gap-2 rounded-[var(--radius-sm)] bg-coral-500/10 px-4 py-3 text-sm text-coral-600 dark:text-coral-500">
           <XCircle className="h-4 w-4 shrink-0" />
-          Something went wrong sending your message. Please try again, or message us
-          on WhatsApp.
+          Something went wrong sending your message. Please try again, or message
+          me on WhatsApp.
         </div>
       )}
 

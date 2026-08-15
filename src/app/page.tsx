@@ -12,7 +12,7 @@ import { buildMetadata } from "@/lib/metadata";
 export const metadata: Metadata = buildMetadata({
   title: "IMswimming by Coach Mary | Swim Lessons in Oud Metha, Dubai",
   description:
-    "Baby & Me, private, semi-private, and group swim lessons in Oud Metha, Dubai. 17 years of certified, safety-first coaching from Coach Mary — home-pool lessons available. Message us on WhatsApp.",
+    "I'm Coach Mary. I teach Baby & Me, private, semi-private, and group swim lessons in Oud Metha, Dubai — 17 years of certified, safety-first coaching, with home-pool lessons available. Message me on WhatsApp.",
   path: "/",
 });
 

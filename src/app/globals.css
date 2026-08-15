@@ -39,6 +39,7 @@
   --surface: #ffffff;
   --surface-tint: var(--color-aqua-100);
   --border-subtle: #e5e5e5;
+  --usp-tone: var(--color-aqua-200);
 
   --radius-sm: 0.5rem;
   --radius-md: 1rem;
@@ -55,6 +56,7 @@
   --surface: var(--color-navy-900);
   --surface-tint: #0a4573;
   --border-subtle: #12507f;
+  --usp-tone: var(--color-navy-900);
 
   --shadow-soft: 0 8px 30px -12px rgba(0, 0, 0, 0.5);
   --shadow-lift: 0 20px 45px -18px rgba(0, 0, 0, 0.6);
@@ -66,6 +68,7 @@
   --color-surface: var(--surface);
   --color-surface-tint: var(--surface-tint);
   --color-border-subtle: var(--border-subtle);
+  --color-usp-tone: var(--usp-tone);
 
   --color-navy-950: var(--color-navy-950);
   --color-navy-900: var(--color-navy-900);
@@ -213,6 +216,82 @@
     animation: toy-bob var(--toy-dur, 6s) ease-in-out infinite;
     animation-delay: var(--toy-delay, 0s);
   }
+}
+
+/* Flip cards — hover/focus driven, so the existing global
+   `transition-duration: 0.001ms` reduced-motion override (above) already
+   does the right thing here: the flip just becomes instant instead of
+   animated, rather than needing special-case handling like the infinite
+   pool-background loops do. */
+.flip-card {
+  perspective: 1400px;
+}
+.flip-card-inner {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+}
+.flip-card:hover .flip-card-inner,
+.flip-card:focus-within .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+@keyframes arrow-nudge {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+}
+@keyframes cta-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .anim-arrow-nudge {
+    animation: arrow-nudge 1.6s ease-in-out infinite;
+  }
+  .anim-cta-pulse {
+    animation: cta-pulse 2.4s ease-out infinite;
+  }
+}
+
+/* Diagonal shine sweep on hover, used by the Button component. */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.7s ease;
+}
+.btn-shine:hover::after {
+  left: 130%;
 }
 
 @media (prefers-reduced-motion: reduce) {

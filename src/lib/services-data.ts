@@ -21,52 +21,52 @@ export const services: ServiceDetail[] = [
     ageRange: "6 months – 3 years",
     format: "Parent + child, in the water together",
     icon: "baby",
-    tagline: "Gentle water bonding for your little one's very first splashes.",
+    tagline: "You're in the water with me — I'll teach you both, together.",
     description:
-      "Baby & Me is a parent-in-the-water class built around trust, not technique. Coach Mary guides you through songs, floats, and gentle submersions that help your baby feel safe in water while you learn exactly how to hold, support, and read your child in the pool. It's often a family's very first step toward lifelong water confidence.",
+      "This is the class I love opening every week with. You're in the water beside your baby the whole time, and I teach you as much as I teach them — how to hold, how to support, how to read what your little one is telling you. We use songs, floats, and gentle submersions to build trust before we ever chase a skill. For a lot of families, this is where a lifetime of water confidence quietly begins.",
     highlights: [
-      "Parent stays in the water the whole class",
-      "Focus on comfort, breath control, and trust — not laps",
-      "Songs and games keep sessions playful and pressure-free",
-      "Safe, shallow, and paced entirely to your baby's comfort",
+      "You stay in the water with your child, the entire class",
+      "I focus on comfort, breath, and trust — not laps or technique",
+      "Songs and games keep it playful, never pressured",
+      "Shallow, safe, and paced entirely to your baby's mood that day",
     ],
     idealFor: [
-      "First-time water exposure for babies and toddlers",
-      "Parents who want to learn safe in-water handling themselves",
-      "Building comfort before starting solo lessons",
+      "A baby or toddler's very first time in the water",
+      "Parents who want to learn safe in-water handling for themselves",
+      "Building comfort before moving into solo lessons later",
     ],
     curriculum: [
       {
         title: "Water comfort & trust",
         description:
-          "Gentle entries, face-splashing games, and holds that help your baby relax instead of tense up.",
+          "Gentle entries and face-splashing games, and holds that help your baby relax instead of tense up in my arms and yours.",
       },
       {
         title: "Assisted floating",
         description:
-          "Supported back and front floats so babies begin to feel how water holds them up.",
+          "I support your baby through back and front floats so they start to feel how water actually holds them up.",
       },
       {
         title: "Guided submersions",
         description:
-          "Cue-based dips introduced only once your baby is ready, always at their pace.",
+          "I only introduce cue-based dips once I can see your baby is ready — always at their pace, never mine.",
       },
       {
         title: "Parent coaching",
         description:
-          "You'll leave knowing how to safely support your child in any pool, not just in class.",
+          "You'll leave knowing how to safely support your child in any pool, not just in our lessons together.",
       },
     ],
     faqs: [
       {
         question: "Does my baby need to be able to hold their head up?",
         answer:
-          "Yes — we start once a baby has good head control, typically from around 6 months. Message us on WhatsApp and we'll confirm they're ready.",
+          "Yes — I like to start once a baby has good head control, usually around 6 months. Message me on WhatsApp and I'll help you figure out if they're ready.",
       },
       {
         question: "What should we bring?",
         answer:
-          "A swim diaper, a favorite floating toy, and a towel. Coach Mary will let you know if anything else is needed for your pool.",
+          "A swim diaper, a favourite floating toy, and a towel. I'll let you know if your specific pool needs anything else.",
       },
     ],
   },
@@ -75,55 +75,55 @@ export const services: ServiceDetail[] = [
     name: "Private Classes",
     shortName: "Private",
     ageRange: "3 years – adult",
-    format: "1-on-1 with Coach Mary",
+    format: "1-on-1 with me",
     icon: "user",
-    tagline: "Fully personalized coaching, at your pace, on your schedule.",
+    tagline: "My full attention, your pace, your schedule.",
     description:
-      "Private lessons are the fastest way to build real swimming skill. Every minute of the class is built around one swimmer — your child, your teen, or you — so Coach Mary can correct technique in real time, work around fears at a comfortable pace, and push toward specific goals like beating a personal best or finally feeling safe in deep water. Private classes can be booked at our Oud Metha pool or at your own building's pool.",
+      "If you want the fastest, most personal way to build real swimming skill, this is it. Every minute of a private lesson is built around one swimmer — your child, your teen, or you — so I can correct technique in real time, work around a specific fear at a pace that actually feels comfortable, and push toward a goal that matters to you, whether that's beating a personal best or simply feeling safe in deep water for the first time. I teach private lessons at my Oud Metha pool, or I'll come to yours.",
     highlights: [
-      "100% of the coach's attention on one swimmer",
+      "100% of my attention on one swimmer, the whole lesson",
       "Flexible scheduling around school, work, or travel",
-      "Available at your home or community pool in Dubai",
-      "Best option for fearful swimmers or focused skill-building",
+      "I'll come to your home or community pool anywhere in Dubai",
+      "My first choice for fearful swimmers or focused skill-building",
     ],
     idealFor: [
       "Nervous or fearful swimmers who need individual pacing",
       "Competitive swimmers refining stroke technique",
-      "Busy families who want scheduling flexibility",
+      "Busy families who need real scheduling flexibility",
       "Adults learning to swim for the first time",
     ],
     curriculum: [
       {
         title: "Assessment & goal setting",
         description:
-          "Coach Mary evaluates comfort and skill level in the first session and builds a plan around your goals.",
+          "In our first session, I get an honest read on comfort and skill level, then build a plan around what you actually want to achieve.",
       },
       {
         title: "Technique correction",
         description:
-          "Real-time feedback on stroke, breathing, and body position — the detail group classes can't offer.",
+          "Real-time feedback on stroke, breathing, and body position — the kind of detail a group class simply can't offer.",
       },
       {
         title: "Confidence milestones",
         description:
-          "Clear, celebrated progress markers, from first unassisted float to full stroke sets.",
+          "I celebrate every clear step forward with you, from a first unassisted float to a full set of laps.",
       },
       {
         title: "Home-pool option",
         description:
-          "Coach Mary travels to your building's pool so lessons fit around your family's routine.",
+          "I'll travel to your building's pool so lessons fit around your family's routine, not the other way around.",
       },
     ],
     faqs: [
       {
         question: "Can private lessons happen at our building's pool?",
         answer:
-          "Yes — this is one of our most requested options. Message us your area and pool access details and we'll confirm availability.",
+          "Yes — this is one of the things families ask me for most. Message me your area and pool access details and I'll confirm I can make it work.",
       },
       {
         question: "How fast will my child progress?",
         answer:
-          "Every swimmer is different, but private lessons typically move faster than group classes because coaching is fully individualized. Coach Mary will give you an honest read after the first session.",
+          "Every swimmer moves at their own pace, but I find private lessons move faster than group classes simply because the coaching is fully built around one person. I'll give you an honest read after our first session together.",
       },
     ],
   },
@@ -134,14 +134,14 @@ export const services: ServiceDetail[] = [
     ageRange: "3 years – adult",
     format: "2–3 swimmers, shared coaching",
     icon: "users",
-    tagline: "Personal attention, shared with a sibling or friend.",
+    tagline: "Personal attention, shared with a sibling or a friend.",
     description:
-      "Semi-private classes pair 2–3 swimmers of similar age and level — often siblings or close friends — so they get near-private attention at a more accessible price. It's a great middle ground for swimmers who want real technique coaching but also enjoy having a familiar face beside them in the water.",
+      "I pair 2–3 swimmers of a similar age and level — often siblings or close friends — so they get attention that's close to private, at a more accessible price. It's a lovely middle ground for swimmers who want real technique coaching but also enjoy having a familiar face in the water beside them.",
     highlights: [
-      "Small group of 2–3 swimmers matched by age and level",
+      "A small group of 2–3 swimmers, matched by age and level",
       "More individual coaching time than a standard group class",
       "A comfortable option for siblings or best friends",
-      "Available at our Oud Metha pool or your home pool",
+      "Available at my Oud Metha pool or your own home pool",
     ],
     idealFor: [
       "Siblings who want to learn together",
@@ -152,17 +152,17 @@ export const services: ServiceDetail[] = [
       {
         title: "Level matching",
         description:
-          "We group swimmers of similar comfort and ability so no one is held back or left behind.",
+          "I group swimmers of similar comfort and ability so no one is held back, and no one is left behind.",
       },
       {
         title: "Shared drills, individual feedback",
         description:
-          "Swimmers work through the same drills while Coach Mary gives each one specific corrections.",
+          "Swimmers work through the same drills while I give each one their own specific corrections.",
       },
       {
         title: "Friendly accountability",
         description:
-          "Swimming alongside a sibling or friend builds confidence and keeps motivation high.",
+          "Swimming alongside a sibling or friend tends to build confidence and keep motivation high, week after week.",
       },
     ],
     faqs: [
@@ -174,7 +174,7 @@ export const services: ServiceDetail[] = [
       {
         question: "What if we don't have a second swimmer to pair with?",
         answer:
-          "Message us on WhatsApp — we can sometimes match your child with another swimmer of a similar age and level.",
+          "Message me on WhatsApp — I can often match your child with another swimmer of a similar age and level.",
       },
     ],
   },
@@ -185,14 +185,14 @@ export const services: ServiceDetail[] = [
     ageRange: "4 years – adult",
     format: "Small groups, up to 6 swimmers",
     icon: "users-round",
-    tagline: "Structured, social lessons that build skill and confidence together.",
+    tagline: "Structured lessons that build skill and confidence together.",
     description:
-      "Group classes bring together swimmers of a similar age and level for a structured lesson that's equal parts skill-building and fun. Small group sizes mean every swimmer still gets individual correction, while the social energy of learning alongside peers keeps kids motivated — and keeps adults showing up. A ladies-only adult group is available for swimmers who prefer a more private setting.",
+      "Group classes bring together swimmers of a similar age and level for a lesson that's equal parts skill-building and genuine fun. I keep the groups small so every swimmer still gets individual correction from me, while the social energy of learning alongside peers keeps kids motivated — and, honestly, keeps adults showing up too. I also run a ladies-only adult group for swimmers who'd prefer a more private setting.",
     highlights: [
       "Small groups (up to 6) so no swimmer gets lost in the crowd",
-      "Structured curriculum from first strokes to endurance sets",
+      "A structured curriculum, from first strokes to endurance sets",
       "Toddler, kids', and adult group options",
-      "Ladies-only adult group available on request",
+      "A ladies-only adult group, available on request",
     ],
     idealFor: [
       "Kids who thrive with peers and a little friendly competition",
@@ -203,29 +203,29 @@ export const services: ServiceDetail[] = [
       {
         title: "Toddler groups (4–6 years)",
         description:
-          "Water confidence, floating, and the foundations of independent movement, taught through games.",
+          "Water confidence, floating, and the foundations of independent movement, all taught through games.",
       },
       {
         title: "Kids' groups (7–14 years)",
         description:
-          "Stroke technique from beginner through advanced, with clear level progression.",
+          "Stroke technique from beginner through advanced, with a clear sense of progression at every level.",
       },
       {
         title: "Adult groups (15+)",
         description:
-          "Beginner-friendly instruction with a ladies-only option, focused on comfort, technique, and fitness.",
+          "Beginner-friendly instruction, with a ladies-only option, focused on comfort, technique, and fitness.",
       },
     ],
     faqs: [
       {
         question: "How many swimmers are in a group?",
         answer:
-          "We cap group classes at 6 swimmers so Coach Mary can still give everyone individual attention.",
+          "I cap group classes at 6 swimmers so I can still give everyone real, individual attention.",
       },
       {
         question: "Is the ladies-only group really just women?",
         answer:
-          "Yes — it's a private, comfortable setting with only female swimmers and Coach Mary, popular with beginners.",
+          "Yes — it's a private, comfortable setting with only female swimmers and me, and it's especially popular with beginners.",
       },
     ],
   },

@@ -4,12 +4,28 @@ import { notFound } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Container, Eyebrow, Section } from "@/components/ui/section";
 import { Reveal, RevealGroup } from "@/components/ui/reveal";
+import { FloatingBubbles } from "@/components/ui/floating-bubbles";
 import { WaveDivider } from "@/components/ui/wave-divider";
 import { buildMetadata } from "@/lib/metadata";
 import { getServiceBySlug, services } from "@/lib/services-data";
 import { whatsappLink } from "@/lib/site-config";
 
 const iconMap = { baby: Baby, user: User, users: Users, "users-round": UsersRound };
+
+// Same rotation as the /services list, so a program's color carries through
+// from the card into its own detail page instead of resetting to plain navy.
+const ICON_THEMES = [
+  "bg-orange-500 text-white",
+  "bg-blue-500 text-white",
+  "bg-aqua-500 text-white",
+  "bg-gold-500 text-navy-950",
+];
+const HIGHLIGHT_THEMES = [
+  "bg-orange-400/20 dark:bg-navy-800",
+  "bg-aqua-100 dark:bg-navy-800",
+  "bg-aqua-100 dark:bg-navy-800",
+  "bg-sun-300 dark:bg-navy-800",
+];
 
 export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
@@ -41,21 +57,17 @@ export default async function ServiceDetailPage({
 
   const Icon = iconMap[service.icon];
   const message = `Hi Coach Mary! I'd like a quote for ${service.name}.`;
+  const themeIndex = services.findIndex((s) => s.slug === service.slug);
+  const iconTheme = ICON_THEMES[themeIndex % ICON_THEMES.length];
+  const highlightTheme = HIGHLIGHT_THEMES[themeIndex % HIGHLIGHT_THEMES.length];
 
   return (
     <>
       <section className="relative overflow-hidden bg-navy-900 pt-32 pb-24 text-white sm:pt-40">
-        <div
-          aria-hidden
-          className="absolute -right-24 top-10 h-80 w-80 rounded-full bg-aqua-400/15 blur-3xl"
-        />
-        <div
-          aria-hidden
-          className="absolute -left-16 bottom-0 h-64 w-64 rounded-full bg-orange-500/15 blur-3xl"
-        />
+        <FloatingBubbles />
         <Container className="relative max-w-3xl">
           <Reveal>
-            <div className="flex h-14 w-14 items-center justify-center rounded-[var(--radius-md)] bg-white/10 text-aqua-300">
+            <div className={`flex h-14 w-14 items-center justify-center rounded-[var(--radius-md)] ${iconTheme}`}>
               <Icon className="h-7 w-7" />
             </div>
             <p className="mt-5 font-display text-sm font-bold uppercase tracking-wide text-aqua-300">
@@ -67,7 +79,7 @@ export default async function ServiceDetailPage({
             <p className="mt-5 text-lg leading-relaxed text-aqua-100/85">{service.tagline}</p>
             <Button href={whatsappLink(message)} variant="whatsapp" size="lg" className="mt-8">
               <MessageCircle className="h-5 w-5" />
-              Get a quote for {service.shortName}
+              Ask me about {service.shortName}
             </Button>
           </Reveal>
         </Container>
@@ -90,7 +102,7 @@ export default async function ServiceDetailPage({
 
             <Reveal delay={0.05} className="mt-10">
               <h3 className="font-display text-xl font-bold text-navy-900 dark:text-white">
-                What we focus on
+                What I focus on
               </h3>
               <div className="mt-5 grid gap-4 sm:grid-cols-2">
                 {service.curriculum.map((c) => (
@@ -129,7 +141,7 @@ export default async function ServiceDetailPage({
           </div>
 
           <div className="space-y-6">
-            <Reveal className="rounded-[var(--radius-lg)] bg-aqua-100 p-7 dark:bg-navy-800">
+            <Reveal className={`rounded-[var(--radius-lg)] p-7 ${highlightTheme}`}>
               <h3 className="font-display text-lg font-bold text-navy-900 dark:text-white">
                 Highlights
               </h3>
@@ -157,7 +169,7 @@ export default async function ServiceDetailPage({
               </ul>
               <Button href={whatsappLink(message)} variant="whatsapp" size="md" className="mt-6 w-full">
                 <MessageCircle className="h-4 w-4" />
-                WhatsApp for pricing
+                Message me for pricing
               </Button>
             </Reveal>
           </div>

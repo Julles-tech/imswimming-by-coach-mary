@@ -5,6 +5,7 @@ import { ContactForm } from "@/components/forms/contact-form";
 import { Button } from "@/components/ui/button";
 import { Container, Eyebrow } from "@/components/ui/section";
 import { Reveal } from "@/components/ui/reveal";
+import { FloatingBubbles } from "@/components/ui/floating-bubbles";
 import { WaveDivider } from "@/components/ui/wave-divider";
 import { buildMetadata } from "@/lib/metadata";
 import { defaultWhatsappMessage, siteConfig, whatsappLink } from "@/lib/site-config";
@@ -12,7 +13,7 @@ import { defaultWhatsappMessage, siteConfig, whatsappLink } from "@/lib/site-con
 export const metadata: Metadata = buildMetadata({
   title: "Contact & Booking",
   description:
-    "Book swim lessons with IMswimming by Coach Mary in Oud Metha, Dubai. Message us on WhatsApp or send a booking request through our contact form.",
+    "Message me on WhatsApp or send a booking request and I'll personally get back to you about swim lessons in Oud Metha, Dubai.",
   path: "/contact",
 });
 
@@ -20,14 +21,7 @@ export default function ContactPage() {
   return (
     <>
       <section className="relative overflow-hidden bg-navy-900 pt-32 pb-24 text-white sm:pt-40">
-        <div
-          aria-hidden
-          className="absolute -right-24 top-10 h-80 w-80 rounded-full bg-gold-500/15 blur-3xl"
-        />
-        <div
-          aria-hidden
-          className="absolute -left-16 bottom-0 h-64 w-64 rounded-full bg-orange-500/15 blur-3xl"
-        />
+        <FloatingBubbles />
         <Container className="relative max-w-2xl">
           <Reveal>
             <Eyebrow className="text-aqua-300">Contact &amp; booking</Eyebrow>
@@ -35,13 +29,14 @@ export default function ContactPage() {
               Let&apos;s find your swimmer&apos;s next class.
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-aqua-100/85">
-              WhatsApp is the fastest way to reach us — most families get a reply
-              and a quote the same day. Prefer to write it all out? Use the form
-              below and we&apos;ll get back to you by email or phone.
+              WhatsApp is the fastest way to reach me — most families hear back
+              from me the same day with a class recommendation and a quote. Prefer
+              to write it all out first? Use the form below and I&apos;ll reply by
+              email or phone.
             </p>
             <Button href={whatsappLink(defaultWhatsappMessage)} variant="whatsapp" size="lg" className="mt-8">
               <MessageCircle className="h-5 w-5" />
-              WhatsApp Coach Mary now
+              Message me now
             </Button>
           </Reveal>
         </Container>
@@ -54,10 +49,10 @@ export default function ContactPage() {
         <Container className="grid grid-cols-1 gap-14 lg:grid-cols-[1.1fr_1fr]">
           <Reveal>
             <h2 className="font-display text-2xl font-extrabold text-navy-900 dark:text-white">
-              Send a booking request
+              Send me a booking request
             </h2>
             <p className="mt-2 text-sm text-ink-900/70 dark:text-aqua-100/70">
-              Fields marked are required — we&apos;ll only use this to reach you
+              Fields marked are required — I&apos;ll only use this to reach you
               about your class.
             </p>
             <div className="mt-8">
@@ -72,7 +67,9 @@ export default function ContactPage() {
               </h3>
               <ul className="mt-5 space-y-4 text-sm">
                 <li className="flex items-start gap-3">
-                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-blue-500 dark:text-aqua-300" />
+                  <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-orange-500 text-white">
+                    <MapPin className="h-3.5 w-3.5" />
+                  </span>
                   <span className="text-ink-900/80 dark:text-aqua-100/80">
                     {siteConfig.location.full}
                     <br />
@@ -82,7 +79,9 @@ export default function ContactPage() {
                   </span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Phone className="h-4 w-4 shrink-0 text-blue-500 dark:text-aqua-300" />
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gold-500 text-navy-950">
+                    <Phone className="h-3.5 w-3.5" />
+                  </span>
                   <a
                     href={`tel:${siteConfig.contact.phoneE164}`}
                     className="text-ink-900/80 hover:underline dark:text-aqua-100/80"
@@ -91,7 +90,9 @@ export default function ContactPage() {
                   </a>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Mail className="h-4 w-4 shrink-0 text-blue-500 dark:text-aqua-300" />
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-blue-500 text-white">
+                    <Mail className="h-3.5 w-3.5" />
+                  </span>
                   <a
                     href={`mailto:${siteConfig.contact.email}`}
                     className="text-ink-900/80 hover:underline dark:text-aqua-100/80"
