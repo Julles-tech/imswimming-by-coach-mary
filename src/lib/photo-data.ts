@@ -2,7 +2,6 @@ export type ShowcasePhoto = {
   src: string;
   alt: string;
   caption: string;
-  span?: "large";
 };
 
 // Real photos from IMswimming's own Instagram promo kit (docs/brand-reference).
@@ -12,7 +11,6 @@ export const showcasePhotos: ShowcasePhoto[] = [
     src: "/photos/coach-with-kids-floats.webp",
     alt: "Coach Mary in the pool with three young students wearing arm floats and goggles",
     caption: "Coach Mary with a kids' group class",
-    span: "large",
   },
   {
     src: "/photos/coach-with-toddler.webp",

@@ -7,10 +7,8 @@ import { showcasePhotos } from "@/lib/photo-data";
 import { defaultWhatsappMessage, whatsappLink } from "@/lib/site-config";
 
 export function PhotoShowcase() {
-  const [large, ...rest] = showcasePhotos;
-
   return (
-    <Section tone="cream" className="relative overflow-hidden py-20 sm:py-28">
+    <Section tone="cream" className="relative overflow-hidden py-14 sm:py-20">
       <div
         aria-hidden
         className="absolute -left-20 top-10 h-72 w-72 rounded-full bg-sun-400/25 blur-3xl"
@@ -39,71 +37,22 @@ export function PhotoShowcase() {
           </Reveal>
         </div>
 
-        <RevealGroup className="mt-12 grid grid-cols-2 gap-4 sm:gap-5 md:grid-cols-3 md:grid-rows-3">
-          <Reveal
-            as="li"
-            className="group relative col-span-2 row-span-1 list-none overflow-hidden rounded-[2rem] shadow-soft md:col-span-2 md:row-span-2"
-          >
-            <div className="relative aspect-[4/3] h-full w-full md:aspect-auto">
-              <Image
-                src={large.src}
-                alt={large.alt}
-                fill
-                sizes="(min-width: 768px) 66vw, 100vw"
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-            </div>
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/85 via-navy-950/10 to-transparent p-5">
-              <p className="font-display text-sm font-bold text-white sm:text-base">
-                {large.caption}
-              </p>
-            </div>
-          </Reveal>
-
-          {rest.slice(0, 2).map((photo) => (
-            <Reveal
-              key={photo.src}
-              as="li"
-              className="group relative list-none overflow-hidden rounded-[1.5rem] shadow-soft md:col-start-3"
-            >
-              <div className="relative aspect-square h-full w-full">
+        <RevealGroup className="mx-auto mt-10 grid max-w-4xl grid-cols-3 gap-3 sm:grid-cols-6 sm:gap-4">
+          {showcasePhotos.map((photo) => (
+            <Reveal key={photo.src} as="li" className="group relative list-none">
+              <div className="relative aspect-square overflow-hidden rounded-xl shadow-soft">
                 <Image
                   src={photo.src}
                   alt={photo.alt}
                   fill
-                  sizes="(min-width: 768px) 33vw, 50vw"
+                  sizes="(min-width: 640px) 16vw, 30vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-              </div>
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/85 via-navy-950/10 to-transparent p-3">
-                <p className="font-display text-xs font-bold text-white sm:text-sm">
-                  {photo.caption}
-                </p>
-              </div>
-            </Reveal>
-          ))}
-
-          {rest.slice(2).map((photo, i) => (
-            <Reveal
-              key={photo.src}
-              as="li"
-              className={`group relative list-none overflow-hidden rounded-[1.5rem] shadow-soft md:col-span-1 md:row-start-3 ${
-                i === 2 ? "col-span-2" : ""
-              }`}
-            >
-              <div className="relative aspect-square h-full w-full md:aspect-square">
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  fill
-                  sizes="(min-width: 768px) 33vw, 100vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-              </div>
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/85 via-navy-950/10 to-transparent p-3">
-                <p className="font-display text-xs font-bold text-white sm:text-sm">
-                  {photo.caption}
-                </p>
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/85 via-navy-950/5 to-transparent p-2">
+                  <p className="font-display text-[10px] font-bold leading-tight text-white sm:text-xs">
+                    {photo.caption}
+                  </p>
+                </div>
               </div>
             </Reveal>
           ))}
