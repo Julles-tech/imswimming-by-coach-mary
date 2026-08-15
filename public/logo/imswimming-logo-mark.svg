@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="badgeGrad" x1="20" y1="10" x2="220" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1C77AE"/>
+      <stop offset="0.55" stop-color="#0E4A78"/>
+      <stop offset="1" stop-color="#0A3557"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="30" y1="170" x2="210" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6FD3EF"/>
+      <stop offset="1" stop-color="#3FA9E0"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="120" cy="120" r="118" fill="url(#badgeGrad)"/>
+
+  <!-- M formed from a single wave stroke (initial + water motion) -->
+  <path d="M 58 158
+           C 58 108, 66 84, 85 84
+           C 103 84, 108 112, 120 128
+           C 132 112, 137 84, 155 84
+           C 174 84, 182 108, 182 158"
+        fill="none" stroke="#FFFFFF" stroke-width="22"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- droplet / sun accent -->
+  <circle cx="176" cy="62" r="10" fill="#F5B942"/>
+
+  <!-- water lines -->
+  <path d="M 40 182 C 66 172, 90 194, 116 182 C 142 170, 166 192, 200 180"
+        fill="none" stroke="url(#waveGrad)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 48 200 C 72 192, 92 208, 116 200 C 140 192, 160 208, 188 200"
+        fill="none" stroke="#3FA9E0" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+</svg>
