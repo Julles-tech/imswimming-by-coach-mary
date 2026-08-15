@@ -20,11 +20,11 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
               aria-expanded={open}
               className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
             >
-              <span className="font-display text-base font-bold text-navy-900 dark:text-white">
+              <span className="font-display text-base font-bold text-navy-900">
                 {item.question}
               </span>
               <ChevronDown
-                className={`h-5 w-5 shrink-0 text-blue-500 transition-transform duration-300 dark:text-aqua-300 ${
+                className={`h-5 w-5 shrink-0 text-blue-500 transition-transform duration-300 ${
                   open ? "rotate-180" : ""
                 }`}
               />
@@ -38,7 +38,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
                   transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
                   className="overflow-hidden"
                 >
-                  <p className="px-6 pb-6 text-sm leading-relaxed text-ink-900/75 dark:text-aqua-100/75">
+                  <p className="px-6 pb-6 text-sm leading-relaxed text-ink-900/75">
                     {item.answer}
                   </p>
                 </motion.div>

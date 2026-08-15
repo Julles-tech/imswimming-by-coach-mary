@@ -16,7 +16,7 @@ export function GalleryTeaser() {
         <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
           <Reveal className="max-w-xl">
             <Eyebrow>In the water with me</Eyebrow>
-            <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 dark:text-white sm:text-4xl">
+            <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 sm:text-4xl">
               A few clips from Instagram &amp; TikTok, straight from class.
             </h2>
           </Reveal>

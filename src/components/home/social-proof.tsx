@@ -8,7 +8,7 @@ function LogoWatermark() {
   return (
     <svg
       aria-hidden
-      className="absolute inset-0 z-0 h-full w-full text-navy-900/[0.05] dark:text-aqua-100/[0.06]"
+      className="absolute inset-0 z-0 h-full w-full text-navy-900/[0.05]"
       preserveAspectRatio="xMidYMid slice"
     >
       <defs>
@@ -46,7 +46,7 @@ export function SocialProof() {
       <Container className="relative z-10">
         <Reveal className="mx-auto max-w-2xl text-center">
           <Eyebrow>What Dubai families tell me</Eyebrow>
-          <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 dark:text-white sm:text-4xl">
+          <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 sm:text-4xl">
             In their own words, not mine.
           </h2>
         </Reveal>
@@ -60,14 +60,14 @@ export function SocialProof() {
                     <Star key={i} className="h-4 w-4 fill-gold-500 text-gold-500" />
                   ))}
                 </div>
-                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-ink-900/85 dark:text-aqua-100/85">
+                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-ink-900/85">
                   &ldquo;{t.quote}&rdquo;
                 </blockquote>
                 <figcaption className="mt-5 border-t border-border-subtle pt-4">
-                  <p className="font-display text-sm font-bold text-navy-900 dark:text-white">
+                  <p className="font-display text-sm font-bold text-navy-900">
                     {t.name}
                   </p>
-                  <p className="text-xs text-ink-900/60 dark:text-aqua-100/60">
+                  <p className="text-xs text-ink-900/60">
                     {t.relation} &middot; {t.program}
                   </p>
                 </figcaption>
@@ -75,7 +75,7 @@ export function SocialProof() {
             </Reveal>
           ))}
         </RevealGroup>
-        <p className="mt-6 text-center text-xs text-ink-900/50 dark:text-aqua-100/50">
+        <p className="mt-6 text-center text-xs text-ink-900/50">
           Representative feedback shared with me by IMswimming families.
         </p>
       </Container>

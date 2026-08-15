@@ -1,7 +1,5 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 :root {
   /* Brand palette — matched to the Rackley Swimming reference palette the
      client asked for (dark navy / light blue-cyan / pink / yellow / gray /
@@ -48,18 +46,6 @@
 
   --shadow-soft: 0 8px 30px -12px rgba(0, 53, 104, 0.25);
   --shadow-lift: 0 20px 45px -18px rgba(0, 53, 104, 0.35);
-}
-
-.dark {
-  --background: var(--color-navy-950);
-  --foreground: var(--color-aqua-100);
-  --surface: var(--color-navy-900);
-  --surface-tint: #0a4573;
-  --border-subtle: #12507f;
-  --usp-tone: var(--color-navy-900);
-
-  --shadow-soft: 0 8px 30px -12px rgba(0, 0, 0, 0.5);
-  --shadow-lift: 0 20px 45px -18px rgba(0, 0, 0, 0.6);
 }
 
 @theme inline {

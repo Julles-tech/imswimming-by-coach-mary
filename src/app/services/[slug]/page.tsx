@@ -21,10 +21,10 @@ const ICON_THEMES = [
   "bg-gold-500 text-navy-950",
 ];
 const HIGHLIGHT_THEMES = [
-  "bg-orange-400/20 dark:bg-navy-800",
-  "bg-aqua-100 dark:bg-navy-800",
-  "bg-aqua-100 dark:bg-navy-800",
-  "bg-sun-300 dark:bg-navy-800",
+  "bg-orange-400/20",
+  "bg-aqua-100",
+  "bg-aqua-100",
+  "bg-sun-300",
 ];
 
 export function generateStaticParams() {
@@ -92,16 +92,16 @@ export default async function ServiceDetailPage({
         <Container className="grid grid-cols-1 gap-14 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <Reveal>
-              <h2 className="font-display text-2xl font-extrabold text-navy-900 dark:text-white">
+              <h2 className="font-display text-2xl font-extrabold text-navy-900">
                 About this program
               </h2>
-              <p className="mt-4 leading-relaxed text-ink-900/80 dark:text-aqua-100/80">
+              <p className="mt-4 leading-relaxed text-ink-900/80">
                 {service.description}
               </p>
             </Reveal>
 
             <Reveal delay={0.05} className="mt-10">
-              <h3 className="font-display text-xl font-bold text-navy-900 dark:text-white">
+              <h3 className="font-display text-xl font-bold text-navy-900">
                 What I focus on
               </h3>
               <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -110,10 +110,10 @@ export default async function ServiceDetailPage({
                     key={c.title}
                     className="rounded-[var(--radius-md)] border border-border-subtle p-5"
                   >
-                    <p className="font-display text-sm font-bold text-navy-900 dark:text-white">
+                    <p className="font-display text-sm font-bold text-navy-900">
                       {c.title}
                     </p>
-                    <p className="mt-1.5 text-sm leading-relaxed text-ink-900/75 dark:text-aqua-100/75">
+                    <p className="mt-1.5 text-sm leading-relaxed text-ink-900/75">
                       {c.description}
                     </p>
                   </div>
@@ -122,16 +122,16 @@ export default async function ServiceDetailPage({
             </Reveal>
 
             <Reveal delay={0.1} className="mt-10">
-              <h3 className="font-display text-xl font-bold text-navy-900 dark:text-white">
+              <h3 className="font-display text-xl font-bold text-navy-900">
                 Common questions
               </h3>
               <div className="mt-5 space-y-5">
                 {service.faqs.map((f) => (
                   <div key={f.question}>
-                    <p className="font-display text-sm font-bold text-navy-900 dark:text-white">
+                    <p className="font-display text-sm font-bold text-navy-900">
                       {f.question}
                     </p>
-                    <p className="mt-1.5 text-sm leading-relaxed text-ink-900/75 dark:text-aqua-100/75">
+                    <p className="mt-1.5 text-sm leading-relaxed text-ink-900/75">
                       {f.answer}
                     </p>
                   </div>
@@ -142,13 +142,13 @@ export default async function ServiceDetailPage({
 
           <div className="space-y-6">
             <Reveal className={`rounded-[var(--radius-lg)] p-7 ${highlightTheme}`}>
-              <h3 className="font-display text-lg font-bold text-navy-900 dark:text-white">
+              <h3 className="font-display text-lg font-bold text-navy-900">
                 Highlights
               </h3>
               <ul className="mt-4 space-y-3">
                 {service.highlights.map((h) => (
-                  <li key={h} className="flex items-start gap-2.5 text-sm text-ink-900/80 dark:text-aqua-100/80">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-blue-500 dark:text-aqua-300" />
+                  <li key={h} className="flex items-start gap-2.5 text-sm text-ink-900/80">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-blue-500" />
                     {h}
                   </li>
                 ))}
@@ -156,12 +156,12 @@ export default async function ServiceDetailPage({
             </Reveal>
 
             <Reveal delay={0.05} className="rounded-[var(--radius-lg)] border border-border-subtle p-7">
-              <h3 className="font-display text-lg font-bold text-navy-900 dark:text-white">
+              <h3 className="font-display text-lg font-bold text-navy-900">
                 Ideal for
               </h3>
               <ul className="mt-4 space-y-3">
                 {service.idealFor.map((h) => (
-                  <li key={h} className="flex items-start gap-2.5 text-sm text-ink-900/80 dark:text-aqua-100/80">
+                  <li key={h} className="flex items-start gap-2.5 text-sm text-ink-900/80">
                     <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-500" />
                     {h}
                   </li>

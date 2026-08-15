@@ -20,9 +20,9 @@ export const metadata: Metadata = buildMetadata({
 // Rotating pink/yellow/blue badge so three category tags don't read as one
 // repeated aqua label.
 const CATEGORY_BADGES = [
-  "bg-orange-400/25 text-orange-600 dark:bg-orange-500/20 dark:text-orange-300",
-  "bg-sun-300 text-orange-600 dark:bg-gold-500/20 dark:text-gold-400",
-  "bg-aqua-100 text-blue-500 dark:bg-navy-800 dark:text-aqua-300",
+  "bg-orange-400/25 text-orange-600",
+  "bg-sun-300 text-orange-600",
+  "bg-aqua-100 text-blue-500",
 ];
 
 function formatDate(dateStr: string) {
@@ -76,23 +76,23 @@ export default function BlogPage() {
                     >
                       {post.category}
                     </span>
-                    <h2 className="mt-4 font-display text-lg font-bold text-navy-900 dark:text-white">
+                    <h2 className="mt-4 font-display text-lg font-bold text-navy-900">
                       {post.title}
                     </h2>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-900/75 dark:text-aqua-100/75">
+                    <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-900/75">
                       {post.excerpt}
                     </p>
-                    <div className="mt-5 flex items-center justify-between border-t border-border-subtle pt-4 text-xs text-ink-900/60 dark:text-aqua-100/60">
+                    <div className="mt-5 flex items-center justify-between border-t border-border-subtle pt-4 text-xs text-ink-900/60">
                       <span className="flex items-center gap-1.5">
                         <Clock className="h-3.5 w-3.5" />
                         {post.readingTime}
                       </span>
-                      <span className="flex items-center gap-1 font-display font-bold text-blue-500 dark:text-aqua-300">
+                      <span className="flex items-center gap-1 font-display font-bold text-blue-500">
                         Read
                         <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
                       </span>
                     </div>
-                    <p className="mt-1 text-xs text-ink-900/45 dark:text-aqua-100/45">
+                    <p className="mt-1 text-xs text-ink-900/45">
                       {formatDate(post.publishedAt)}
                     </p>
                   </div>
@@ -103,10 +103,10 @@ export default function BlogPage() {
         </Container>
       </Section>
 
-      <section className="bg-cream-100 py-16 dark:bg-navy-950 sm:py-20">
+      <section className="bg-cream-100 py-16 sm:py-20">
         <Container className="flex flex-col items-center gap-5 text-center">
           <Reveal>
-            <h2 className="font-display text-2xl font-extrabold text-navy-900 dark:text-white sm:text-3xl">
+            <h2 className="font-display text-2xl font-extrabold text-navy-900 sm:text-3xl">
               Have a question I haven&apos;t answered here yet?
             </h2>
           </Reveal>

@@ -19,7 +19,7 @@ const interests = [
 ] as const;
 
 const inputClass =
-  "w-full rounded-[var(--radius-sm)] border border-border-subtle bg-cream-50 px-4 py-3 text-sm text-ink-900 placeholder:text-ink-900/40 transition-colors focus:border-blue-500 focus:outline-none dark:bg-navy-900 dark:text-aqua-100 dark:placeholder:text-aqua-100/30";
+  "w-full rounded-[var(--radius-sm)] border border-border-subtle bg-cream-50 px-4 py-3 text-sm text-ink-900 placeholder:text-ink-900/40 transition-colors focus:border-blue-500 focus:outline-none";
 
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
@@ -57,11 +57,11 @@ export function ContactForm() {
         animate={{ opacity: 1, y: 0 }}
         className="flex flex-col items-center rounded-[var(--radius-lg)] border border-border-subtle bg-surface p-10 text-center"
       >
-        <CheckCircle2 className="h-12 w-12 text-blue-500 dark:text-aqua-300" />
-        <h3 className="mt-4 font-display text-xl font-bold text-navy-900 dark:text-white">
+        <CheckCircle2 className="h-12 w-12 text-blue-500" />
+        <h3 className="mt-4 font-display text-xl font-bold text-navy-900">
           Message sent!
         </h3>
-        <p className="mt-2 max-w-sm text-sm text-ink-900/70 dark:text-aqua-100/70">
+        <p className="mt-2 max-w-sm text-sm text-ink-900/70">
           Thanks for reaching out — I typically reply within one business day.
           For a faster response, message me directly on WhatsApp.
         </p>
@@ -82,14 +82,14 @@ export function ContactForm() {
     <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-5">
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="name" className="mb-1.5 block text-sm font-semibold text-navy-900 dark:text-white">
+          <label htmlFor="name" className="mb-1.5 block text-sm font-semibold text-navy-900">
             Full name
           </label>
           <input id="name" className={inputClass} {...register("name")} aria-invalid={!!errors.name} />
           {errors.name && <p className="mt-1.5 text-xs text-coral-500">{errors.name.message}</p>}
         </div>
         <div>
-          <label htmlFor="phone" className="mb-1.5 block text-sm font-semibold text-navy-900 dark:text-white">
+          <label htmlFor="phone" className="mb-1.5 block text-sm font-semibold text-navy-900">
             Phone number
           </label>
           <input id="phone" className={inputClass} {...register("phone")} aria-invalid={!!errors.phone} />
@@ -98,7 +98,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="email" className="mb-1.5 block text-sm font-semibold text-navy-900 dark:text-white">
+        <label htmlFor="email" className="mb-1.5 block text-sm font-semibold text-navy-900">
           Email address
         </label>
         <input id="email" type="email" className={inputClass} {...register("email")} aria-invalid={!!errors.email} />
@@ -106,7 +106,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="interest" className="mb-1.5 block text-sm font-semibold text-navy-900 dark:text-white">
+        <label htmlFor="interest" className="mb-1.5 block text-sm font-semibold text-navy-900">
           Class interest
         </label>
         <select id="interest" className={cn(inputClass, "appearance-none")} {...register("interest")}>
@@ -119,7 +119,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="message" className="mb-1.5 block text-sm font-semibold text-navy-900 dark:text-white">
+        <label htmlFor="message" className="mb-1.5 block text-sm font-semibold text-navy-900">
           Tell me about your swimmer
         </label>
         <textarea
@@ -134,7 +134,7 @@ export function ContactForm() {
       </div>
 
       {status === "error" && (
-        <div className="flex items-center gap-2 rounded-[var(--radius-sm)] bg-coral-500/10 px-4 py-3 text-sm text-coral-600 dark:text-coral-500">
+        <div className="flex items-center gap-2 rounded-[var(--radius-sm)] bg-coral-500/10 px-4 py-3 text-sm text-coral-600">
           <XCircle className="h-4 w-4 shrink-0" />
           Something went wrong sending your message. Please try again, or message
           me on WhatsApp.

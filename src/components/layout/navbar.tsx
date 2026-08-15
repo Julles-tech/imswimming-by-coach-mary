@@ -7,7 +7,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { ThemeToggle } from "@/components/theme-toggle";
 import { services } from "@/lib/services-data";
 import { defaultWhatsappMessage, whatsappLink } from "@/lib/site-config";
 import { cn } from "@/lib/utils";
@@ -76,7 +75,7 @@ export function Navbar() {
             <span
               className={cn(
                 "font-display text-lg font-extrabold tracking-tight sm:text-xl",
-                solid ? "text-navy-900 dark:text-white" : "text-white"
+                solid ? "text-navy-900" : "text-white"
               )}
             >
               IMswimming
@@ -84,7 +83,7 @@ export function Navbar() {
             <span
               className={cn(
                 "text-[10px] font-semibold uppercase tracking-[0.2em] sm:text-xs",
-                solid ? "text-blue-500 dark:text-aqua-300" : "text-aqua-200"
+                solid ? "text-blue-500" : "text-aqua-200"
               )}
             >
               By Coach Mary
@@ -106,7 +105,7 @@ export function Navbar() {
                   className={cn(
                     "flex items-center gap-1 rounded-full px-4 py-2 font-display text-sm font-semibold transition-colors",
                     solid
-                      ? "text-navy-800 hover:bg-aqua-100 dark:text-aqua-100 dark:hover:bg-navy-800"
+                      ? "text-navy-800 hover:bg-aqua-100"
                       : "text-white hover:bg-white/15"
                   )}
                 >
@@ -126,7 +125,7 @@ export function Navbar() {
                         <Link
                           key={child.href}
                           href={child.href}
-                          className="block rounded-[var(--radius-sm)] px-4 py-2.5 text-sm font-medium text-ink-900 transition-colors hover:bg-aqua-100 dark:text-aqua-100 dark:hover:bg-navy-800"
+                          className="block rounded-[var(--radius-sm)] px-4 py-2.5 text-sm font-medium text-ink-900 transition-colors hover:bg-aqua-100"
                         >
                           {child.label}
                         </Link>
@@ -142,7 +141,7 @@ export function Navbar() {
                 className={cn(
                   "rounded-full px-4 py-2 font-display text-sm font-semibold transition-colors",
                   solid
-                    ? "text-navy-800 hover:bg-aqua-100 dark:text-aqua-100 dark:hover:bg-navy-800"
+                    ? "text-navy-800 hover:bg-aqua-100"
                     : "text-white hover:bg-white/15"
                 )}
               >
@@ -153,7 +152,6 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <ThemeToggle />
           <Button href={whatsappLink(defaultWhatsappMessage)} variant="whatsapp" size="sm">
             <MessageCircle className="h-4 w-4" />
             Message Me
@@ -161,7 +159,6 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
-          <ThemeToggle />
           <button
             type="button"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
@@ -169,7 +166,7 @@ export function Navbar() {
             className={cn(
               "flex h-11 w-11 items-center justify-center rounded-full border transition-colors",
               solid
-                ? "border-border-subtle text-navy-800 dark:text-aqua-100"
+                ? "border-border-subtle text-navy-800"
                 : "border-white/40 text-white"
             )}
           >
@@ -197,7 +194,7 @@ export function Navbar() {
                 >
                   <Link
                     href={link.href}
-                    className="block rounded-[var(--radius-sm)] px-3 py-3 font-display text-base font-semibold text-navy-900 dark:text-aqua-100"
+                    className="block rounded-[var(--radius-sm)] px-3 py-3 font-display text-base font-semibold text-navy-900"
                   >
                     {link.label}
                   </Link>
@@ -207,7 +204,7 @@ export function Navbar() {
                         <Link
                           key={child.href}
                           href={child.href}
-                          className="rounded-[var(--radius-sm)] px-3 py-2 text-sm text-ink-900/80 dark:text-aqua-100/80"
+                          className="rounded-[var(--radius-sm)] px-3 py-2 text-sm text-ink-900/80"
                         >
                           {child.label}
                         </Link>
@@ -218,7 +215,7 @@ export function Navbar() {
               ))}
               <Link
                 href="/contact"
-                className="mt-2 rounded-[var(--radius-sm)] px-3 py-3 font-display text-base font-semibold text-navy-900 dark:text-aqua-100"
+                className="mt-2 rounded-[var(--radius-sm)] px-3 py-3 font-display text-base font-semibold text-navy-900"
               >
                 Contact
               </Link>

@@ -34,8 +34,8 @@ export function GalleryGrid() {
             className={cn(
               "rounded-full px-4 py-2 font-display text-sm font-semibold transition-colors",
               active === cat
-                ? "bg-navy-900 text-white dark:bg-aqua-400 dark:text-navy-950"
-                : "bg-aqua-100 text-navy-800 hover:bg-aqua-200 dark:bg-navy-800 dark:text-aqua-100 dark:hover:bg-navy-700"
+                ? "bg-navy-900 text-white"
+                : "bg-aqua-100 text-navy-800 hover:bg-aqua-200"
             )}
           >
             {cat}

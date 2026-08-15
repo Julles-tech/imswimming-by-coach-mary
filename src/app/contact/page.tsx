@@ -48,10 +48,10 @@ export default function ContactPage() {
       <section className="bg-surface py-20 sm:py-28">
         <Container className="grid grid-cols-1 gap-14 lg:grid-cols-[1.1fr_1fr]">
           <Reveal>
-            <h2 className="font-display text-2xl font-extrabold text-navy-900 dark:text-white">
+            <h2 className="font-display text-2xl font-extrabold text-navy-900">
               Send me a booking request
             </h2>
-            <p className="mt-2 text-sm text-ink-900/70 dark:text-aqua-100/70">
+            <p className="mt-2 text-sm text-ink-900/70">
               Fields marked are required — I&apos;ll only use this to reach you
               about your class.
             </p>
@@ -62,7 +62,7 @@ export default function ContactPage() {
 
           <Reveal delay={0.1} className="space-y-6">
             <div className="rounded-[var(--radius-lg)] border border-border-subtle p-7">
-              <h3 className="font-display text-lg font-bold text-navy-900 dark:text-white">
+              <h3 className="font-display text-lg font-bold text-navy-900">
                 Get in touch directly
               </h3>
               <ul className="mt-5 space-y-4 text-sm">
@@ -70,10 +70,10 @@ export default function ContactPage() {
                   <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-orange-500 text-white">
                     <MapPin className="h-3.5 w-3.5" />
                   </span>
-                  <span className="text-ink-900/80 dark:text-aqua-100/80">
+                  <span className="text-ink-900/80">
                     {siteConfig.location.full}
                     <br />
-                    <span className="text-ink-900/55 dark:text-aqua-100/55">
+                    <span className="text-ink-900/55">
                       {siteConfig.location.serviceNote}
                     </span>
                   </span>
@@ -84,7 +84,7 @@ export default function ContactPage() {
                   </span>
                   <a
                     href={`tel:${siteConfig.contact.phoneE164}`}
-                    className="text-ink-900/80 hover:underline dark:text-aqua-100/80"
+                    className="text-ink-900/80 hover:underline"
                   >
                     {siteConfig.contact.phoneDisplay}
                   </a>
@@ -95,7 +95,7 @@ export default function ContactPage() {
                   </span>
                   <a
                     href={`mailto:${siteConfig.contact.email}`}
-                    className="text-ink-900/80 hover:underline dark:text-aqua-100/80"
+                    className="text-ink-900/80 hover:underline"
                   >
                     {siteConfig.contact.email}
                   </a>
@@ -107,7 +107,7 @@ export default function ContactPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="IMswimming on Instagram"
-                  className="flex h-10 w-10 items-center justify-center rounded-full bg-aqua-100 text-navy-800 transition-colors hover:bg-aqua-400 hover:text-navy-950 dark:bg-navy-800 dark:text-aqua-200"
+                  className="flex h-10 w-10 items-center justify-center rounded-full bg-aqua-100 text-navy-800 transition-colors hover:bg-aqua-400 hover:text-navy-950"
                 >
                   <InstagramIcon className="h-5 w-5" />
                 </a>
@@ -116,7 +116,7 @@ export default function ContactPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="IMswimming on TikTok"
-                  className="flex h-10 w-10 items-center justify-center rounded-full bg-aqua-100 text-navy-800 transition-colors hover:bg-aqua-400 hover:text-navy-950 dark:bg-navy-800 dark:text-aqua-200"
+                  className="flex h-10 w-10 items-center justify-center rounded-full bg-aqua-100 text-navy-800 transition-colors hover:bg-aqua-400 hover:text-navy-950"
                 >
                   <TiktokIcon className="h-5 w-5" />
                 </a>
@@ -124,11 +124,11 @@ export default function ContactPage() {
             </div>
 
             <div className="rounded-[var(--radius-lg)] border border-border-subtle p-7">
-              <h3 className="flex items-center gap-2 font-display text-lg font-bold text-navy-900 dark:text-white">
-                <Clock className="h-5 w-5 text-blue-500 dark:text-aqua-300" />
+              <h3 className="flex items-center gap-2 font-display text-lg font-bold text-navy-900">
+                <Clock className="h-5 w-5 text-blue-500" />
                 Hours
               </h3>
-              <ul className="mt-4 space-y-2 text-sm text-ink-900/80 dark:text-aqua-100/80">
+              <ul className="mt-4 space-y-2 text-sm text-ink-900/80">
                 {siteConfig.hours.map((h) => (
                   <li key={h.day} className="flex justify-between gap-4">
                     <span>{h.day}</span>

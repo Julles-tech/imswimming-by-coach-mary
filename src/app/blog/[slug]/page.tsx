@@ -96,7 +96,7 @@ export default async function BlogPostPage({
 
       <Section tone="surface" className="py-16 sm:py-20">
         <Container className="max-w-3xl">
-          <Reveal className="space-y-5 text-lg leading-relaxed text-ink-900/85 dark:text-aqua-100/85">
+          <Reveal className="space-y-5 text-lg leading-relaxed text-ink-900/85">
             {post.intro.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
@@ -105,10 +105,10 @@ export default async function BlogPostPage({
           <div className="mt-10 space-y-10">
             {post.sections.map((section, i) => (
               <Reveal key={section.heading} delay={Math.min(i * 0.05, 0.2)}>
-                <h2 className="font-display text-xl font-extrabold text-navy-900 dark:text-white sm:text-2xl">
+                <h2 className="font-display text-xl font-extrabold text-navy-900 sm:text-2xl">
                   {section.heading}
                 </h2>
-                <div className="mt-3 space-y-4 leading-relaxed text-ink-900/80 dark:text-aqua-100/80">
+                <div className="mt-3 space-y-4 leading-relaxed text-ink-900/80">
                   {section.paragraphs.map((p, j) => (
                     <p key={j}>{p}</p>
                   ))}
@@ -117,17 +117,17 @@ export default async function BlogPostPage({
             ))}
           </div>
 
-          <Reveal className="mt-10 space-y-4 text-lg leading-relaxed text-ink-900/85 dark:text-aqua-100/85">
+          <Reveal className="mt-10 space-y-4 text-lg leading-relaxed text-ink-900/85">
             {post.closing.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
           </Reveal>
 
-          <Reveal delay={0.1} className="mt-10 rounded-[var(--radius-lg)] bg-aqua-100 p-7 dark:bg-navy-800">
-            <p className="font-display text-lg font-bold text-navy-900 dark:text-white">
+          <Reveal delay={0.1} className="mt-10 rounded-[var(--radius-lg)] bg-aqua-100 p-7">
+            <p className="font-display text-lg font-bold text-navy-900">
               Want to talk this through?
             </p>
-            <p className="mt-2 text-sm leading-relaxed text-ink-900/80 dark:text-aqua-100/80">
+            <p className="mt-2 text-sm leading-relaxed text-ink-900/80">
               Message me on WhatsApp — I read and reply to every message myself.
             </p>
             <Button href={whatsappLink(message)} variant="whatsapp" size="md" className="mt-5">

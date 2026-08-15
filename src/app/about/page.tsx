@@ -94,13 +94,13 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={0.1}>
             <Eyebrow>A little about me</Eyebrow>
-            <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 dark:text-white sm:text-4xl">
+            <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 sm:text-4xl">
               {siteConfig.founder.name}
             </h2>
-            <p className="mt-2 font-display text-sm font-bold uppercase tracking-wide text-blue-500 dark:text-aqua-300">
+            <p className="mt-2 font-display text-sm font-bold uppercase tracking-wide text-blue-500">
               {siteConfig.founder.role} &middot; {siteConfig.founder.yearsExperience} years in the water
             </p>
-            <p className="mt-5 leading-relaxed text-ink-900/80 dark:text-aqua-100/80">
+            <p className="mt-5 leading-relaxed text-ink-900/80">
               I&apos;ve spent the last 17 years teaching swimmers of every age and
               every starting point — babies taking their very first dip, teenagers
               working toward a personal best, and adults who&apos;ve waited years to
@@ -109,15 +109,15 @@ export default function AboutPage() {
               directly, whether you come to me in Oud Metha or I come to you, at
               your own building&apos;s pool.
             </p>
-            <p className="mt-4 leading-relaxed text-ink-900/80 dark:text-aqua-100/80">
+            <p className="mt-4 leading-relaxed text-ink-900/80">
               What hasn&apos;t changed in all that time is this: I teach the
               swimmer in front of me, not a script. That&apos;s true whether
               you&apos;re six months old or sixty.
             </p>
             <ul className="mt-6 space-y-3">
               {credentials.map((c) => (
-                <li key={c} className="flex items-start gap-3 text-sm text-ink-900/80 dark:text-aqua-100/80">
-                  <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-blue-500 dark:text-aqua-300" />
+                <li key={c} className="flex items-start gap-3 text-sm text-ink-900/80">
+                  <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-blue-500" />
                   {c}
                 </li>
               ))}
@@ -139,7 +139,7 @@ export default function AboutPage() {
         <Container>
           <Reveal className="mx-auto max-w-2xl text-center">
             <Eyebrow>What guides my teaching</Eyebrow>
-            <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 dark:text-white sm:text-4xl">
+            <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 sm:text-4xl">
               The same three things, in every single lesson.
             </h2>
           </Reveal>
@@ -150,10 +150,10 @@ export default function AboutPage() {
                   <div className={`flex h-12 w-12 items-center justify-center rounded-[var(--radius-md)] ${v.chip}`}>
                     <v.icon className="h-6 w-6" />
                   </div>
-                  <h3 className="mt-5 font-display text-lg font-bold text-navy-900 dark:text-white">
+                  <h3 className="mt-5 font-display text-lg font-bold text-navy-900">
                     {v.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-ink-900/75 dark:text-aqua-100/75">
+                  <p className="mt-2 text-sm leading-relaxed text-ink-900/75">
                     {v.description}
                   </p>
                 </div>

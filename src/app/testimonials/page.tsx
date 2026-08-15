@@ -76,14 +76,14 @@ export default function TestimonialsPage() {
                       <Star key={si} className="h-4 w-4 fill-gold-500 text-gold-500" />
                     ))}
                   </div>
-                  <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-ink-900/85 dark:text-aqua-100/85">
+                  <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-ink-900/85">
                     &ldquo;{t.quote}&rdquo;
                   </blockquote>
                   <figcaption className="mt-5 border-t border-border-subtle pt-4">
-                    <p className="font-display text-sm font-bold text-navy-900 dark:text-white">
+                    <p className="font-display text-sm font-bold text-navy-900">
                       {t.name}
                     </p>
-                    <p className="text-xs text-ink-900/60 dark:text-aqua-100/60">
+                    <p className="text-xs text-ink-900/60">
                       {t.relation} &middot; {t.program}
                     </p>
                   </figcaption>
@@ -91,16 +91,16 @@ export default function TestimonialsPage() {
               </Reveal>
             ))}
           </RevealGroup>
-          <p className="mt-8 text-center text-xs text-ink-900/50 dark:text-aqua-100/50">
+          <p className="mt-8 text-center text-xs text-ink-900/50">
             Representative feedback shared with me by IMswimming families.
           </p>
         </Container>
       </section>
 
-      <section className="bg-cream-100 py-16 dark:bg-navy-950 sm:py-20">
+      <section className="bg-cream-100 py-16 sm:py-20">
         <Container className="flex flex-col items-center gap-5 text-center">
           <Reveal>
-            <h2 className="font-display text-2xl font-extrabold text-navy-900 dark:text-white sm:text-3xl">
+            <h2 className="font-display text-2xl font-extrabold text-navy-900 sm:text-3xl">
               I&apos;d love to help write your family&apos;s story next.
             </h2>
           </Reveal>

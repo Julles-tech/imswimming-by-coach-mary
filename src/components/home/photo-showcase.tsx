@@ -84,14 +84,14 @@ export function PhotoShowcase() {
           <div className="order-1 lg:order-none lg:col-start-2 lg:row-start-1">
             <Reveal className="max-w-xl">
               <Eyebrow>In the water together</Eyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 dark:text-white sm:text-4xl">
+              <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 sm:text-4xl">
                 Real classes, real moments — no one standing in for anyone.
               </h2>
-              <p className="mt-3 text-ink-900/75 dark:text-aqua-100/75">
+              <p className="mt-3 text-ink-900/75">
                 These are straight from my own pool days — babies, toddlers, kids,
                 and adults, all building confidence one splash at a time.
               </p>
-              <p className="mt-4 text-ink-900/75 dark:text-aqua-100/75">
+              <p className="mt-4 text-ink-900/75">
                 No stock photography here, and no stand-ins — every face you see is a
                 real student of mine, caught mid-lesson. I could tell you trust is
                 built slowly, but it&apos;s easier to just show you: a toddler who

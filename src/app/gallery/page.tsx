@@ -69,10 +69,10 @@ export default function GalleryPage() {
         </Container>
       </section>
 
-      <section className="bg-cream-100 py-16 dark:bg-navy-950 sm:py-20">
+      <section className="bg-cream-100 py-16 sm:py-20">
         <Container className="flex flex-col items-center gap-5 text-center">
           <Reveal>
-            <h2 className="font-display text-2xl font-extrabold text-navy-900 dark:text-white sm:text-3xl">
+            <h2 className="font-display text-2xl font-extrabold text-navy-900 sm:text-3xl">
               I&apos;d love to capture your swimmer&apos;s next milestone here.
             </h2>
           </Reveal>

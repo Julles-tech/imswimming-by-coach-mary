@@ -69,22 +69,22 @@ export default function ServicesPage() {
                     </div>
                     <div>
                       <div className="flex flex-wrap items-center gap-3">
-                        <h2 className="font-display text-2xl font-extrabold text-navy-900 dark:text-white">
+                        <h2 className="font-display text-2xl font-extrabold text-navy-900">
                           {service.name}
                         </h2>
-                        <span className="rounded-full bg-aqua-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-blue-500 dark:bg-navy-800 dark:text-aqua-300">
+                        <span className="rounded-full bg-aqua-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-blue-500">
                           {service.ageRange}
                         </span>
                       </div>
-                      <p className="mt-2 text-sm font-semibold text-ink-900/60 dark:text-aqua-100/60">
+                      <p className="mt-2 text-sm font-semibold text-ink-900/60">
                         {service.format}
                       </p>
-                      <p className="mt-4 max-w-2xl leading-relaxed text-ink-900/80 dark:text-aqua-100/80">
+                      <p className="mt-4 max-w-2xl leading-relaxed text-ink-900/80">
                         {service.description}
                       </p>
                       <ul className="mt-5 grid gap-2 sm:grid-cols-2">
                         {service.highlights.slice(0, 4).map((h) => (
-                          <li key={h} className="flex items-start gap-2 text-sm text-ink-900/75 dark:text-aqua-100/75">
+                          <li key={h} className="flex items-start gap-2 text-sm text-ink-900/75">
                             <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-500" />
                             {h}
                           </li>
@@ -116,20 +116,20 @@ export default function ServicesPage() {
       <Section tone="aqua" className="py-16 sm:py-20">
         <Container className="flex flex-col items-center gap-4 text-center">
           <Reveal>
-            <h2 className="font-display text-2xl font-extrabold text-navy-900 dark:text-white sm:text-3xl">
+            <h2 className="font-display text-2xl font-extrabold text-navy-900 sm:text-3xl">
               {siteConfig.offer.headline} registration —{" "}
-              <span className="text-blue-500 dark:text-aqua-300">
+              <span className="text-blue-500">
                 {siteConfig.offer.priceNow} {siteConfig.offer.currency}
               </span>
             </h2>
-            <p className="mt-3 text-sm text-ink-900/70 dark:text-aqua-100/70">
+            <p className="mt-3 text-sm text-ink-900/70">
               {siteConfig.offer.ctaNote}
             </p>
           </Reveal>
           <Reveal delay={0.1}>
             <Link
               href="/contact"
-              className="mt-2 inline-flex items-center gap-1.5 font-display text-sm font-bold text-navy-800 hover:underline dark:text-aqua-200"
+              className="mt-2 inline-flex items-center gap-1.5 font-display text-sm font-bold text-navy-800 hover:underline"
             >
               Or fill out my contact form
               <ArrowRight className="h-4 w-4" />

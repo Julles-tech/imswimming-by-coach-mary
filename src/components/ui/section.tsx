@@ -9,10 +9,10 @@ type SectionProps = {
 };
 
 const toneStyles: Record<NonNullable<SectionProps["tone"]>, string> = {
-  cream: "bg-cream-100 dark:bg-navy-950 text-ink-900 dark:text-aqua-100",
-  surface: "bg-surface text-ink-900 dark:text-aqua-100",
+  cream: "bg-cream-100 text-ink-900",
+  surface: "bg-surface text-ink-900",
   navy: "bg-navy-900 text-white",
-  aqua: "bg-aqua-100 dark:bg-navy-900 text-ink-900 dark:text-aqua-100",
+  aqua: "bg-aqua-100 text-ink-900",
 };
 
 export function Section({ children, className, tone = "surface", id }: SectionProps) {
@@ -37,7 +37,7 @@ export function Eyebrow({ children, className }: { children: ReactNode; classNam
   return (
     <p
       className={cn(
-        "font-display text-sm font-bold uppercase tracking-[0.2em] text-blue-500 dark:text-aqua-300",
+        "font-display text-sm font-bold uppercase tracking-[0.2em] text-blue-500",
         className
       )}
     >

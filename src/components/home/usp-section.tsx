@@ -8,8 +8,8 @@ const points = [
     title: "Safety first, always",
     description:
       "I pace every lesson to the swimmer in front of me, not the clock. I'm First Aid & CPR certified, and I will never rush a nervous swimmer.",
-    front: "bg-aqua-100 dark:bg-navy-800",
-    frontText: "text-navy-900 dark:text-white",
+    front: "bg-aqua-100",
+    frontText: "text-navy-900",
     iconChip: "bg-blue-500 text-white",
     back: "bg-aqua-500",
     backText: "text-white",
@@ -19,8 +19,8 @@ const points = [
     title: "17 years, every age",
     description:
       "From 6-month-old babies to adult beginners, I've built my whole approach around meeting each swimmer exactly where they are — not where a curriculum says they should be.",
-    front: "bg-sun-300 dark:bg-navy-800",
-    frontText: "text-navy-900 dark:text-white",
+    front: "bg-sun-300",
+    frontText: "text-navy-900",
     iconChip: "bg-gold-500 text-navy-950",
     back: "bg-gold-500",
     backText: "text-navy-950",
@@ -30,8 +30,8 @@ const points = [
     title: "Your pool or mine",
     description:
       "I'm based in Oud Metha, but I also bring private and semi-private lessons to your own building's pool, anywhere in Dubai.",
-    front: "bg-orange-400/25 dark:bg-navy-800",
-    frontText: "text-navy-900 dark:text-white",
+    front: "bg-orange-400/25",
+    frontText: "text-navy-900",
     iconChip: "bg-orange-500 text-white",
     back: "bg-orange-500",
     backText: "text-white",
@@ -55,10 +55,10 @@ export function UspSection() {
       <Container>
         <Reveal className="max-w-2xl">
           <Eyebrow>Why families choose to work with me</Eyebrow>
-          <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 dark:text-white sm:text-4xl">
+          <h2 className="mt-3 font-display text-3xl font-extrabold text-navy-900 sm:text-4xl">
             I teach swimming the way a nervous first-timer actually needs it taught.
           </h2>
-          <p className="mt-2 text-sm text-ink-900/60 dark:text-aqua-100/60">
+          <p className="mt-2 text-sm text-ink-900/60">
             Hover a card (or tab to it) to flip it over.
           </p>
         </Reveal>

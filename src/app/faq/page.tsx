@@ -47,7 +47,7 @@ export default function FaqPage() {
         <Container className="max-w-3xl space-y-14">
           {faqCategories.map((cat, i) => (
             <Reveal key={cat.category}>
-              <h2 className="mb-5 flex items-center gap-2.5 font-display text-xl font-extrabold text-navy-900 dark:text-white">
+              <h2 className="mb-5 flex items-center gap-2.5 font-display text-xl font-extrabold text-navy-900">
                 <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${CATEGORY_DOTS[i % CATEGORY_DOTS.length]}`} />
                 {cat.category}
               </h2>
@@ -57,10 +57,10 @@ export default function FaqPage() {
         </Container>
       </section>
 
-      <section className="bg-cream-100 py-16 dark:bg-navy-950 sm:py-20">
+      <section className="bg-cream-100 py-16 sm:py-20">
         <Container className="flex flex-col items-center gap-5 text-center">
           <Reveal>
-            <h2 className="font-display text-2xl font-extrabold text-navy-900 dark:text-white sm:text-3xl">
+            <h2 className="font-display text-2xl font-extrabold text-navy-900 sm:text-3xl">
               Still have a question?
             </h2>
           </Reveal>

@@ -32,13 +32,12 @@ This is a real, client-facing production build — not a template or demo.
 | Animation | Framer Motion (scroll reveals, menu/accordion transitions) + hand-built CSS/SVG animation for the hero background | Framer Motion for UI-level micro-interactions. The hero background was originally a React Three Fiber water shader; see §5 for why it was replaced with a pure CSS/SVG 2D scene (no WebGL dependency at all now). |
 | Forms | react-hook-form + zod (`src/lib/contact-schema.ts`, shared by the client form and the API route) | Type-safe validation on both sides with one schema. |
 | Icons | lucide-react | Brand/social icons (Instagram, TikTok) were removed from recent lucide-react releases, so `src/components/icons/social-icons.tsx` has two small hand-drawn substitutes. |
-| Theme | next-themes | Class-based dark mode (`.dark`) with system-preference default and a manual toggle in the nav. |
 | Package manager | npm | Per brief. |
 
 ## 3. Design system
 
 Colors, fonts, and spacing/radius/shadow tokens are defined once in
-`src/app/globals.css` under `:root` / `.dark` and re-exposed to Tailwind via
+`src/app/globals.css` under `:root` and re-exposed to Tailwind via
 `@theme inline`, so every `bg-navy-900`, `text-aqua-300`, `shadow-soft`, etc.
 utility is generated from those tokens — there is no second source of truth.
 
@@ -79,10 +78,12 @@ gradient sequence rather than a single sunset hue.
 - Rounded-pill buttons everywhere (`--radius-pill`), reinforcing the "soft, safe, kid-friendly" feel against the more structured card grid.
 - Scroll-triggered reveal animation (`src/components/ui/reveal.tsx`) applied consistently to section content, single vocabulary reused everywhere rather than a different effect per section.
 
-**Dark mode:** fully supported, system-aware by default with a manual toggle
-(moon/sun icon in the nav). Not treated as an afterthought — every custom
-component uses the `dark:` variant or theme tokens rather than hard-coded
-light colors.
+**Theme:** light mode only, by explicit client request. The site previously
+shipped a fully-supported dark mode (`next-themes`, a `.dark` token set, and
+a nav toggle); this was removed entirely — no theme provider, no toggle, no
+`dark:` variants — rather than just hiding the toggle, so there's a single
+rendering path and CSS variables in `src/app/globals.css` are the only
+source of truth for color.
 
 ## 4. Reference site: what was replicated from aqua-tots.com
 

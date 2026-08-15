@@ -11,11 +11,11 @@ export const buttonStyles = cva(
         primary:
           "btn-shine bg-gold-500 text-navy-950 shadow-soft hover:bg-gold-400 hover:shadow-lift hover:-translate-y-0.5",
         secondary:
-          "btn-shine bg-navy-800 text-white hover:bg-navy-700 hover:-translate-y-0.5 dark:bg-aqua-400 dark:text-navy-950 dark:hover:bg-aqua-300",
+          "btn-shine bg-navy-800 text-white hover:bg-navy-700 hover:-translate-y-0.5",
         outline:
-          "border-2 border-navy-800 text-navy-800 hover:bg-navy-800 hover:text-white dark:border-aqua-300 dark:text-aqua-200 dark:hover:bg-aqua-300 dark:hover:text-navy-950",
+          "border-2 border-navy-800 text-navy-800 hover:bg-navy-800 hover:text-white",
         ghost:
-          "text-navy-800 hover:bg-navy-800/10 dark:text-aqua-100 dark:hover:bg-white/10",
+          "text-navy-800 hover:bg-navy-800/10",
         whatsapp:
           "btn-shine bg-[#25D366] text-white hover:bg-[#1fb959] hover:-translate-y-0.5 shadow-soft hover:shadow-lift",
       },
