@@ -42,24 +42,32 @@ Colors, fonts, and spacing/radius/shadow tokens are defined once in
 `@theme inline`, so every `bg-navy-900`, `text-aqua-300`, `shadow-soft`, etc.
 utility is generated from those tokens — there is no second source of truth.
 
-**Palette** — extracted from the client's own Instagram promo graphics
-(`docs/brand-reference/IGpost-1.png`, `IGpost-2.png`) rather than invented:
+**Palette (current, v3) — matched to a reference site the client named:**
+[rackleyswimming.com.au](https://rackleyswimming.com.au/). The client asked
+to use that site's colors directly ("light blue, pink, yellow, dark blue,
+gray and white"); the exact hex values below were pulled from that site's
+own live CSS (`--e-global-color-primary/secondary/accent/text` custom
+properties and a star-icon SVG asset), not eyeballed:
 
-- `navy-950` `#071c2e` / `navy-900` `#0a2c47` / `navy-800` `#0e3a5c` — primary dark surfaces, nav, footer.
-- `blue-500` `#1c77ae`, `aqua-500` `#3fa9e0`, `aqua-400` `#4fc1e9` — primary brand accent (pool-water blues from the flyer's gradient sky/water).
-- `gold-500` `#f5b942`, `sun-400` `#ffd35c` — the flyer's sun/highlight yellows; `gold-500` is the primary CTA/button color everywhere, `sun-400` is the brighter glow/sparkle tone.
-- `orange-600` `#e8622c` / `orange-500` `#f2894b` — the flyer's "Personal Coaching" ribbon and sandy-sunset orange. Added in a second design pass (see below) to push the tropical/kiddie energy further: hero sunset wash, decorative blobs on every page hero, USP icon chips, gallery tile gradients, offer banner.
-- `coral-500` `#d9483a` — the flyer's "55% OFF" stamp red; reserved for genuine urgency/error states now that orange carries the general "warm accent" role.
-- `cream-50/100` — light-mode background, evoking the flyer's sky rather than a stock white.
+- `navy-950` `#001d3d` / `navy-900` `#003568` (**Rackley's exact primary**) / `navy-800` `#0a4a86` — primary dark surfaces, nav, footer, hero water shader's deep tone.
+- `blue-500` `#0672a6` — a darkened mid-blue used only where blue needs to work as small/body text on a light background (their `#00AEEF` fails AA contrast as text at that size).
+- `aqua-500` `#00aeef` (**Rackley's exact secondary**), `aqua-300` `#6acff6` (**their exact light-blue swatch**) — backgrounds, icons, large elements, shader's shallow-water tone.
+- `gold-500` `#ffc600` (**Rackley's exact yellow**, sourced from their star-rating icon), `sun-400` `#ffe066` — primary CTA/button color and light glow/sparkle tone. Token *names* kept as `gold-*`/`sun-*` from the previous pass rather than renamed to `yellow-*`, to avoid a sweeping rename across every component — see the note in `globals.css`.
+- `orange-500` `#ef3f6c` (**Rackley's exact accent pink**), `orange-400` `#f69ca6` (their light-pink tint) — token names kept as `orange-*` for the same reason, but the hue is now pink: offer badges, decorative hero blobs, gallery gradients, icon chips.
+- `coral-500` `#e62626` — a red actually seen on Rackley's site, reserved for genuine urgency/error states (form validation messages).
+- `gray-600` `#707070` (their body-text gray), `gray-300` `#c1c1c1` — new neutral tokens, used sparingly alongside the navy/white-driven neutrals already in place.
+- `cream-50` `#ffffff` / `cream-100` `#f7f7f8` — plain white and off-white, matching the reference's much more neutral (less blue-tinted) light background than the original v1 palette.
+- `ink-900` `#232323` — body text, shifted from a navy-tinted near-black to a true neutral to match the reference's gray-driven text system.
 
-**Design note (v2 pass):** the first pass leaned on gold as the only warm
-accent; the client asked for a stronger tropical/kiddie feel matching
-`IGpost-1.png`'s sun-and-beach energy, so a full `orange`/`sun` scale was
-added and threaded through the hero (a real sunset-over-pool gradient wash
-+ warm-tinted wave foam in the shader + gold sparkles instead of white),
-every page hero's decorative blobs, and the icon chips in the homepage USP
-section (each card now gets a different warm/cool accent instead of one
-uniform color) for a more playful, less corporate feel.
+**Design history:** v1 launched with colors extracted from the client's own
+Instagram flyers (navy/aqua/gold only). v2 added a tropical orange/sun
+scale for a stronger kiddie/sunset feel. v3 (current) replaced that
+orange/sunset direction with the Rackley Swimming reference palette above
+per explicit client request — same token architecture and usage sites
+(hero gradient + shader, every page hero's decorative blobs, USP icon
+chips, gallery tile gradients, offer banner, logo mark), just repointed to
+the new hex values, which is why one hero shows a yellow→pink→light-blue→navy
+gradient sequence rather than a single sunset hue.
 
 **Typography** — `next/font/google`:
 - Display: **Baloo 2** (`--font-display`) — rounded and warm enough to feel kid-friendly without tipping into "childish," used for all headings, nav, buttons.

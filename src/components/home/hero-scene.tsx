@@ -63,8 +63,8 @@ function WaterSurface() {
   const uniforms = useMemo(
     () => ({
       uTime: { value: 0 },
-      uColorDeep: { value: new THREE.Color("#0a2c47") },
-      uColorShallow: { value: new THREE.Color("#3fa9e0") },
+      uColorDeep: { value: new THREE.Color("#003568") },
+      uColorShallow: { value: new THREE.Color("#00aeef") },
     }),
     []
   );
@@ -95,10 +95,10 @@ export function HeroScene() {
       dpr={[1, 1.75]}
       gl={{ antialias: true, alpha: true }}
     >
-      <color attach="background" args={["#0a2c47"]} />
-      <fog attach="fog" args={["#0a2c47", 3, 7.5]} />
+      <color attach="background" args={["#001d3d"]} />
+      <fog attach="fog" args={["#001d3d", 3, 7.5]} />
       <WaterSurface />
-      <Sparkles count={70} scale={[6, 2, 3]} size={3} speed={0.25} opacity={0.65} color="#ffd35c" position={[0, 0.2, 0.5]} />
+      <Sparkles count={70} scale={[6, 2, 3]} size={3} speed={0.25} opacity={0.65} color="#ffe066" position={[0, 0.2, 0.5]} />
     </Canvas>
   );
 }

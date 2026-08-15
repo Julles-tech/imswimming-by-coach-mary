@@ -33,7 +33,7 @@ export function Hero() {
     <section className="relative flex min-h-[92vh] items-center overflow-hidden bg-navy-900 pt-20">
       <div className="absolute inset-0">
         {reducedMotion ? (
-          <div className="h-full w-full bg-[radial-gradient(ellipse_at_top,_#ffd35c_0%,_#f2894b_22%,_#1c77ae_46%,_#0a2c47_72%,_#071c2e_100%)]" />
+          <div className="h-full w-full bg-[radial-gradient(ellipse_at_top,_#ffc600_0%,_#ef3f6c_22%,_#00aeef_48%,_#003568_75%,_#001d3d_100%)]" />
         ) : (
           <HeroScene />
         )}

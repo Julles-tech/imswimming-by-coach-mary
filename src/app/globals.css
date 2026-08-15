@@ -3,52 +3,58 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  /* Brand palette — extracted from IMswimming's Instagram promo kit */
-  --color-navy-950: #071c2e;
-  --color-navy-900: #0a2c47;
-  --color-navy-800: #0e3a5c;
-  --color-navy-700: #134a73;
-  --color-navy-600: #1a5e8f;
-  --color-blue-500: #1c77ae;
-  --color-aqua-500: #3fa9e0;
-  --color-aqua-400: #4fc1e9;
-  --color-aqua-300: #7fd8f2;
-  --color-aqua-200: #b9ecfa;
-  --color-aqua-100: #e4f8fd;
-  --color-gold-500: #f5b942;
-  --color-gold-400: #f8cb6e;
-  --color-sun-400: #ffd35c;
-  --color-sun-300: #ffe08c;
-  --color-orange-600: #e8622c;
-  --color-orange-500: #f2894b;
-  --color-orange-400: #f7a468;
-  --color-coral-600: #c23f31;
-  --color-coral-500: #d9483a;
-  --color-cream-100: #f7fbfd;
-  --color-cream-50: #fcfefe;
-  --color-ink-900: #0b2130;
+  /* Brand palette — matched to the Rackley Swimming reference palette the
+     client asked for (dark navy / light blue-cyan / pink / yellow / gray /
+     white). Token *names* are kept stable for the rest of the codebase, but
+     note the remapped hues: `gold-*`/`sun-*` now hold YELLOW (was gold),
+     and `orange-*` now holds PINK (was orange) — see CLAUDE.md §3. */
+  --color-navy-950: #001d3d;
+  --color-navy-900: #003568;
+  --color-navy-800: #0a4a86;
+  --color-navy-700: #0f5a9e;
+  --color-navy-600: #1a6fb8;
+  --color-blue-500: #0672a6;
+  --color-aqua-500: #00aeef;
+  --color-aqua-400: #33c3f0;
+  --color-aqua-300: #6acff6;
+  --color-aqua-200: #a9e4fa;
+  --color-aqua-100: #e6f7fd;
+  --color-gold-500: #ffc600;
+  --color-gold-400: #ffdb4d;
+  --color-sun-400: #ffe066;
+  --color-sun-300: #fff3c4;
+  --color-orange-600: #d42f5c;
+  --color-orange-500: #ef3f6c;
+  --color-orange-400: #f69ca6;
+  --color-coral-600: #c41f1f;
+  --color-coral-500: #e62626;
+  --color-gray-600: #707070;
+  --color-gray-300: #c1c1c1;
+  --color-cream-100: #f7f7f8;
+  --color-cream-50: #ffffff;
+  --color-ink-900: #232323;
 
   --background: var(--color-cream-50);
   --foreground: var(--color-ink-900);
   --surface: #ffffff;
   --surface-tint: var(--color-aqua-100);
-  --border-subtle: #dcecf4;
+  --border-subtle: #e5e5e5;
 
   --radius-sm: 0.5rem;
   --radius-md: 1rem;
   --radius-lg: 1.75rem;
   --radius-pill: 999px;
 
-  --shadow-soft: 0 8px 30px -12px rgba(10, 44, 71, 0.25);
-  --shadow-lift: 0 20px 45px -18px rgba(10, 44, 71, 0.35);
+  --shadow-soft: 0 8px 30px -12px rgba(0, 53, 104, 0.25);
+  --shadow-lift: 0 20px 45px -18px rgba(0, 53, 104, 0.35);
 }
 
 .dark {
   --background: var(--color-navy-950);
   --foreground: var(--color-aqua-100);
   --surface: var(--color-navy-900);
-  --surface-tint: #0d3552;
-  --border-subtle: #17415f;
+  --surface-tint: #0a4573;
+  --border-subtle: #12507f;
 
   --shadow-soft: 0 8px 30px -12px rgba(0, 0, 0, 0.5);
   --shadow-lift: 0 20px 45px -18px rgba(0, 0, 0, 0.6);
@@ -81,6 +87,8 @@
   --color-orange-400: var(--color-orange-400);
   --color-coral-600: var(--color-coral-600);
   --color-coral-500: var(--color-coral-500);
+  --color-gray-600: var(--color-gray-600);
+  --color-gray-300: var(--color-gray-300);
   --color-cream-100: var(--color-cream-100);
   --color-cream-50: var(--color-cream-50);
   --color-ink-900: var(--color-ink-900);

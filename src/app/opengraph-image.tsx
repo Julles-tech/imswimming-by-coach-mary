@@ -16,13 +16,13 @@ export default function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px",
-          background: "linear-gradient(135deg, #0a2c47 0%, #071c2e 100%)",
+          background: "linear-gradient(135deg, #003568 0%, #001d3d 100%)",
           fontFamily: "sans-serif",
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
           <svg width="88" height="88" viewBox="0 0 240 240">
-            <circle cx="120" cy="120" r="118" fill="#1c77ae" />
+            <circle cx="120" cy="120" r="118" fill="#00aeef" />
             <path
               d="M 58 158 C 58 108, 66 84, 85 84 C 103 84, 108 112, 120 128 C 132 112, 137 84, 155 84 C 174 84, 182 108, 182 158"
               fill="none"
@@ -31,11 +31,11 @@ export default function OpengraphImage() {
               strokeLinecap="round"
               strokeLinejoin="round"
             />
-            <circle cx="176" cy="62" r="10" fill="#F5B942" />
+            <circle cx="176" cy="62" r="10" fill="#FFC600" />
           </svg>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ fontSize: 44, fontWeight: 800, color: "#ffffff" }}>IMswimming</div>
-            <div style={{ fontSize: 20, fontWeight: 600, color: "#7fd8f2", letterSpacing: 4 }}>
+            <div style={{ fontSize: 20, fontWeight: 600, color: "#6acff6", letterSpacing: 4 }}>
               BY COACH MARY
             </div>
           </div>
@@ -43,7 +43,7 @@ export default function OpengraphImage() {
         <div style={{ display: "flex", marginTop: 56, fontSize: 40, fontWeight: 700, color: "#ffffff", maxWidth: 920 }}>
           Swim lessons Dubai families actually trust.
         </div>
-        <div style={{ display: "flex", marginTop: 20, fontSize: 24, color: "#b9ecfa" }}>
+        <div style={{ display: "flex", marginTop: 20, fontSize: 24, color: "#a9e4fa" }}>
           Oud Metha, Dubai · Baby & Me · Private · Semi-Private · Group
         </div>
       </div>
